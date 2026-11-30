@@ -3897,9 +3897,11 @@
       "SLE-1026001110": {
         "note": "",
         "addr": "Družstevní 226 Hrádek 338 42",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "11:11",
+        "confirmed_window": "11:15 - 13:15"
       },
       "SLE-1026001137": {
         "note": "",
