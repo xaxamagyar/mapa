@@ -3879,9 +3879,11 @@
       "SLE-1026001140": {
         "note": "",
         "addr": "Kladrubská 1122, Vejprnice 33027",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "09:13",
+        "confirmed_window": "09:15 - 11:15"
       },
       "SLE-1026001138": {
         "note": "",
