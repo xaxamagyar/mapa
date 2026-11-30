@@ -3886,7 +3886,7 @@
         "confirmed_window": "09:15 - 11:15"
       },
       "SLE-1026001138": {
-        "note": "",
+        "note": "volat půl hodiny dopředu",
         "addr": "Purkyňova 740, Klatovy 33901",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -4031,8 +4031,8 @@
         "PSČ": "33901",
         "Chyba": "",
         "Telefon": "+420603275822",
-        "Dobírka (Kč)": "9977",
-        "Poznámka": "",
+        "Dobírka (Kč)": "9977.0",
+        "Poznámka": "volat půl hodiny dopředu",
         "lat": 49.40426,
         "lon": 13.28492,
         "E-shop": "Slevadoma.cz",
