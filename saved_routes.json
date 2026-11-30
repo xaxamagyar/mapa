@@ -3888,9 +3888,11 @@
       "SLE-1026001138": {
         "note": "",
         "addr": "Purkyňova 740, Klatovy 33901",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "10:06",
+        "confirmed_window": "10:15 - 12:15"
       },
       "SLE-1026001110": {
         "note": "",
