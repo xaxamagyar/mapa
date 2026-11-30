@@ -3868,7 +3868,7 @@
         "confirmed_window": "08:00 - 10:00"
       },
       "SLE-1026001114": {
-        "note": "",
+        "note": "Paní může max. do 10.00",
         "addr": "Sokolovská 11, Plzeň 32300",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -3981,8 +3981,8 @@
         "PSČ": "32300",
         "Chyba": "",
         "Telefon": "+420721578027",
-        "Dobírka (Kč)": "11867",
-        "Poznámka": "",
+        "Dobírka (Kč)": "11867.0",
+        "Poznámka": "Paní může max. do 10.00",
         "lat": 49.76866,
         "lon": 13.36487,
         "E-shop": "Slevadoma.cz",
@@ -4183,7 +4183,7 @@
     ],
     "total_km": 533,
     "total_hours": "7h 51min",
-    "total_cod": 63127,
+    "total_cod": 63127.0,
     "kasac_value": 2000,
     "start_time_str": "07:00",
     "slow_mode": false,
