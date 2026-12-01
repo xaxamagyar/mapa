@@ -3914,9 +3914,11 @@
       "SLE-1026001141": {
         "note": "",
         "addr": "Osvobození V 378, Fryšták 76316",
-        "dispatch_status": "SMS",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:52",
+        "confirmed_window": "14:00 - 16:00"
       },
       "SLE-1026001051": {
         "note": "",
