@@ -3921,9 +3921,11 @@
       "SLE-1026001051": {
         "note": "",
         "addr": "Trojanovice 129 Frenštát pod Radhoštěm 74401",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "15:15",
+        "confirmed_window": "15:15 - 17:15"
       },
       "SLE-1026001107": {
         "note": "",
