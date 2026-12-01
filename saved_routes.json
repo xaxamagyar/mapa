@@ -3854,6 +3854,7 @@
       "SLE-1026001110",
       "SLE-1026001137",
       "SLE-1026001136",
+      "SLE-1026001143",
       "SLE-1026001069",
       "SLE-1026001099"
     ],
@@ -3863,81 +3864,70 @@
         "addr": "Hradecko 73 Kralovice 33141",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "07:59",
-        "confirmed_window": "08:00 - 10:00"
+        "tt_price": 0.0
       },
       "SLE-1026001114": {
         "note": "Paní může max. do 10.00",
         "addr": "Sokolovská 11, Plzeň 32300",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "08:48",
-        "confirmed_window": "09:00 - 11:00"
+        "tt_price": 0.0
       },
       "SLE-1026001140": {
         "note": "",
         "addr": "Kladrubská 1122, Vejprnice 33027",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "09:13",
-        "confirmed_window": "09:15 - 11:15"
+        "tt_price": 0.0
       },
       "SLE-1026001138": {
         "note": "volat půl hodiny dopředu",
         "addr": "Purkyňova 740, Klatovy 33901",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "10:06",
-        "confirmed_window": "10:15 - 12:15"
+        "tt_price": 0.0
       },
       "SLE-1026001110": {
         "note": "",
         "addr": "Družstevní 226 Hrádek 338 42",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "11:11",
-        "confirmed_window": "11:15 - 13:15"
+        "tt_price": 0.0
       },
       "SLE-1026001137": {
         "note": "",
         "addr": "Zaječov 409, Zaječov 26763",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "11:44",
-        "confirmed_window": "11:45 - 13:45"
+        "tt_price": 0.0
       },
       "SLE-1026001136": {
         "note": "",
         "addr": "Horosedly 35, Horosedly 39806",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "12:52",
-        "confirmed_window": "13:00 - 15:00"
+        "tt_price": 0.0
+      },
+      "SLE-1026001143": {
+        "note": "",
+        "addr": "Čimelice 301 Čimelice 398 04",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
       },
       "SLE-1026001069": {
         "note": "",
         "addr": "Jankovcova 67 Praha 7 170 00",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "14:06",
-        "confirmed_window": "14:15 - 16:15"
+        "tt_price": 0.0
       },
       "SLE-1026001099": {
         "note": "",
         "addr": "Běleč 46 Běleč 27363",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "14:56",
-        "confirmed_window": "15:00 - 17:00"
+        "tt_price": 0.0
       }
     },
     "itinerary_data": [
@@ -3961,8 +3951,8 @@
         "Počet balíků": NaN,
         "Čas příjezdu": "07:00",
         "Okno příjezdu (2h)": "-",
-        "Vzdálen k další (km)": 69,
-        "Čas k další (min)": 59
+        "Vzdálen k další (km)": 68,
+        "Čas k další (min)": 58
       },
       {
         "Číslo objednávky": "SLE-1026001101",
@@ -3978,11 +3968,11 @@
         "lon": 13.50262,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Rohová jídelní lavice PREZIDENT | dub sonoma - koženka hnědá ( 160x120 cm )",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Hradecko 73 Kralovice 33141",
         "Ulice": "Hradecko 73 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "07:59",
+        "Čas příjezdu": "07:58",
         "Okno příjezdu (2h)": "08:00 - 10:00",
         "Vzdálen k další (km)": 37,
         "Čas k další (min)": 39
@@ -4001,11 +3991,11 @@
         "lon": 13.36487,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská matrace JUNIOR COCO 11 cm – PUR pěna T25 + kokosová vrstva, H3 [Varianta: 90x200]<br>- 1x Dětská matrace JUNIOR COCO 11 cm – PUR pěna T25 + kokosová vrstva, H3 [Varianta: 90x190]<br>- 1x Dětská postel s přistýlkou MONIKA PINE vč. roštů + ŠUPLÍKY [Varianta: 90x200]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Sokolovská 11 Plzeň 32300",
         "Ulice": "Sokolovská 11",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "08:48",
+        "Čas příjezdu": "08:47",
         "Okno příjezdu (2h)": "09:00 - 11:00",
         "Vzdálen k další (km)": 11,
         "Čas k další (min)": 15
@@ -4024,11 +4014,11 @@
         "lon": 13.27233,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská postel RENE se zábranou proti pádu – 120x200, 140x200, 160x200 cm s roštem [Varianta: Barva: Bezbarvý lak, Rozměr: 140 x 200 cm]<br>- 1x Pěnová matrace LARIA RE pěna výška 15 cm [Varianta: Matrace rozměr: 140 x 200 cm]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Kladrubská 1122 Vejprnice 33027",
         "Ulice": "Kladrubská 1122",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "09:13",
+        "Čas příjezdu": "09:12",
         "Okno příjezdu (2h)": "09:15 - 11:15",
         "Vzdálen k další (km)": 47,
         "Čas k další (min)": 43
@@ -4047,11 +4037,11 @@
         "lon": 13.28492,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská postel z masivu ANETA PINE s přistýlkou a úložným prostorem (vč. roštů) [Varianta: Barva: Barva šedá, Rozměr: 90 x 200 cm]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Purkyňova 740 Klatovy 33901",
         "Ulice": "Purkyňova 740",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "10:06",
+        "Čas příjezdu": "10:05",
         "Okno příjezdu (2h)": "10:15 - 12:15",
         "Vzdálen k další (km)": 62,
         "Čas k další (min)": 55
@@ -4070,11 +4060,11 @@
         "lon": 13.65132,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Věšák na oblečení | Panelový věšák WHOMP",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Družstevní 226 Hrádek 338 42",
         "Ulice": "Družstevní 226 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "11:11",
+        "Čas příjezdu": "11:10",
         "Okno příjezdu (2h)": "11:15 - 13:15",
         "Vzdálen k další (km)": 19,
         "Čas k další (min)": 23
@@ -4093,11 +4083,11 @@
         "lon": 13.84516,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská postel z masivu ANETA PINE s přistýlkou a úložným prostorem (vč. roštů) [Varianta: Barva: Bezbarvý lak, Rozměr: 90 x 200 cm]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Zaječov 409 Zaječov 26763",
         "Ulice": "Zaječov 409",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "11:44",
+        "Čas příjezdu": "11:43",
         "Okno příjezdu (2h)": "11:45 - 13:45",
         "Vzdálen k další (km)": 57,
         "Čas k další (min)": 58
@@ -4116,37 +4106,60 @@
         "lon": 14.05117,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 3x Chránič matrace s PU [Varianta: Rozměr: 90 x 200 cm]<br>- 1x Dětská postel z masivu ANETA PINE s přistýlkou a úložným prostorem (vč. roštů) [Varianta: Barva: Bezbarvý lak, Rozměr: 90 x 200 cm]<br>- 1x Dřevěný noční stolek CLASSIC KN-28 masiv borovice [Varianta: Barva: Bezbarvý lak]<br>- 1x Matrace do přistýlky výška 11 cm JUNIOR COCO [Varianta: 90x190]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Horosedly 35 Horosedly 39806",
         "Ulice": "Horosedly 35",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "12:52",
+        "Čas příjezdu": "12:51",
         "Okno příjezdu (2h)": "13:00 - 15:00",
-        "Vzdálen k další (km)": 86,
-        "Čas k další (min)": 64
+        "Vzdálen k další (km)": 6,
+        "Čas k další (min)": 10
+      },
+      {
+        "Číslo objednávky": "SLE-1026001143",
+        "Příjemce": "Kristýna Hulešová",
+        "Tisk_Adresa": "Čimelice 301 Čimelice 398 04",
+        "Město": "Čimelice",
+        "PSČ": "398 04",
+        "Chyba": "",
+        "Telefon": "+420607926144",
+        "Dobírka (Kč)": "3758",
+        "Poznámka": "",
+        "lat": 49.46792,
+        "lon": 14.07324,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: dub kraft - bílý]",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Čimelice 301 Čimelice 398 04",
+        "Ulice": "Čimelice 301 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "13:11",
+        "Okno příjezdu (2h)": "13:15 - 15:15",
+        "Vzdálen k další (km)": 84,
+        "Čas k další (min)": 60
       },
       {
         "Číslo objednávky": "SLE-1026001069",
         "Příjemce": "Vojtěch Jirouš",
         "Tisk_Adresa": "Jankovcova 67 Praha 7 170 00",
-        "Město": "Praha 7",
-        "PSČ": "170 00",
+        "Město": "Praha 3",
+        "PSČ": "13000",
         "Chyba": "",
         "Telefon": "+420777181653",
         "Dobírka (Kč)": "3358",
         "Poznámka": "",
-        "lat": 50.10998,
-        "lon": 14.44584,
+        "lat": 50.07706,
+        "lon": 14.46254,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: bílá]",
-        "Status": "Naskladněno",
-        "Celá_adresa": "Jankovcova 67 Praha 7 170 00",
-        "Ulice": "Jankovcova 67 nan",
+        "Status": "ROZVOZ ( P )",
+        "Celá_adresa": "Chrudimská 1418/2 Praha 3 13000",
+        "Ulice": "Chrudimská 1418/2",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "14:06",
-        "Okno příjezdu (2h)": "14:15 - 16:15",
+        "Čas příjezdu": "14:21",
+        "Okno příjezdu (2h)": "14:30 - 16:30",
         "Vzdálen k další (km)": 42,
-        "Čas k další (min)": 40
+        "Čas k další (min)": 45
       },
       {
         "Číslo objednávky": "SLE-1026001099",
@@ -4162,12 +4175,12 @@
         "lon": 13.99063,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: wenge]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Běleč 46 Běleč 27363",
         "Ulice": "Běleč 46 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "14:56",
-        "Okno příjezdu (2h)": "15:00 - 17:00",
+        "Čas příjezdu": "15:16",
+        "Okno příjezdu (2h)": "15:30 - 17:30",
         "Vzdálen k další (km)": 103,
         "Čas k další (min)": 75
       },
@@ -4189,15 +4202,15 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "16:21",
+        "Čas příjezdu": "16:41",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
         "Čas k další (min)": 0
       }
     ],
-    "total_km": 533,
-    "total_hours": "7h 51min",
-    "total_cod": 63127.0,
+    "total_km": 536,
+    "total_hours": "8h 1min",
+    "total_cod": 66885,
     "kasac_value": 2000,
     "start_time_str": "07:00",
     "slow_mode": false,
@@ -4211,8 +4224,6 @@
     },
     "total_tt_price": 0.0,
     "sleep_after_oid": null,
-    "day2_start_time_str": "08:00",
-    "locked_by": "Ruda",
-    "locked_at": 1796113460.6769955
+    "day2_start_time_str": "08:00"
   }
 ]
