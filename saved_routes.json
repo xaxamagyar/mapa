@@ -3873,7 +3873,7 @@
       "SLE-1026000983": {
         "note": "",
         "addr": "Okružní 1946/13 Žďár Nad Sázavou 591 01",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
