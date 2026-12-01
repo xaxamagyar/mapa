@@ -3880,9 +3880,11 @@
       "SLE-1026001111": {
         "note": "",
         "addr": "Opálkova 21 Brno 635 00",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "11:37",
+        "confirmed_window": "11:45 - 13:45"
       },
       "SLE-1026001135": {
         "note": "",
