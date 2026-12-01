@@ -3889,7 +3889,7 @@
       "SLE-1026001135": {
         "note": "",
         "addr": "Svážná 26, Brno 63400",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
