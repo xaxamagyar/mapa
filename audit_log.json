@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "01.12.2026 12:20:19",
+    "Uživatel": "Ruda",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-002 / POLSKO | Neurčeno | Řidič: AAA",
+    "Objednávka": "SLE-1026000983",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "01.12.2026 12:16:30",
     "Uživatel": "Ruda",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-002 | 18.09.2026 | Řidič: RUDAS",
     "Objednávka": "",
     "Detail": "Soupis pro skladníka"
-  },
-  {
-    "Čas": "18.09.2026 12:06:02",
-    "Uživatel": "Anuš",
-    "Akce": "Tisk PDF",
-    "Rozvoz": "R-002 | 18.09.2026 | Řidič: RUDAS",
-    "Objednávka": "",
-    "Detail": "Soupis pro dispečera"
   }
 ]
