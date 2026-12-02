@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.12.2026 18:46:55",
+    "Uživatel": "Ruda",
+    "Akce": "Aktualizace",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
+  },
+  {
     "Čas": "02.12.2026 18:44:17",
     "Uživatel": "Ruda",
     "Akce": "Tisk PDF",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-02 | Neurčeno | Řidič: AAA",
     "Objednávka": "",
     "Detail": "Soupis pro dispečera"
-  },
-  {
-    "Čas": "02.10.2026 09:11:53",
-    "Uživatel": "Páťa",
-    "Akce": "Tisk PDF",
-    "Rozvoz": "R-02 | Neurčeno | Řidič: AAA",
-    "Objednávka": "",
-    "Detail": "Soupis pro řidiče"
   }
 ]
