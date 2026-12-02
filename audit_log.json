@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.12.2026 17:44:22",
+    "Uživatel": "Ruda",
+    "Akce": "Tisk PDF",
+    "Rozvoz": "R-001 / PLZEŇ | 02.12.2026 | Řidič: AAA",
+    "Objednávka": "",
+    "Detail": "Soupis pro skladníka"
+  },
+  {
     "Čas": "02.12.2026 17:44:20",
     "Uživatel": "Ruda",
     "Akce": "Tisk PDF",
@@ -7985,14 +7993,6 @@
   },
   {
     "Čas": "01.10.2026 16:36:28",
-    "Uživatel": "Ruda",
-    "Akce": "Aktualizace",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
-  },
-  {
-    "Čas": "01.10.2026 16:22:39",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
     "Rozvoz": "",
