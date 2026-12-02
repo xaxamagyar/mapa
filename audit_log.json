@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.12.2026 08:18:28",
+    "Uživatel": "Ruda",
+    "Akce": "Tisk PDF",
+    "Rozvoz": "R-001 / PLZEŇ | 02.12.2026 | Řidič: AAA",
+    "Objednávka": "",
+    "Detail": "Soupis pro skladníka"
+  },
+  {
     "Čas": "02.12.2026 08:18:26",
     "Uživatel": "Ruda",
     "Akce": "Tisk PDF",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-005 ( PLZEŇ ) | 24.09.2026 | Řidič: RUDAS",
     "Objednávka": "MAX-92602391",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "22.09.2026 09:31:13",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-005 ( PLZEŇ ) | 24.09.2026 | Řidič: RUDAS",
-    "Objednávka": "MAX-92602659",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
