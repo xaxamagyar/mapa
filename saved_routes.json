@@ -4292,9 +4292,11 @@
       "SLE-1026001109": {
         "note": "",
         "addr": "K.H. Máchy 480/4, Loučná 43511",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "18:16",
+        "confirmed_window": "18:30 - 20:30"
       },
       "SLE-1026001115": {
         "note": "",
