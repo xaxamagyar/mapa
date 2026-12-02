@@ -4301,7 +4301,7 @@
       "SLE-1026001115": {
         "note": "",
         "addr": "Švabinského 658, Bílina 41801",
-        "dispatch_status": "",
+        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       },
@@ -4337,7 +4337,8 @@
         "Čas příjezdu": "17:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 83,
-        "Čas k další (min)": 76
+        "Čas k další (min)": 76,
+        "Čas přejezdu": "1:16 h"
       },
       {
         "Číslo objednávky": "SLE-1026001109",
@@ -4359,8 +4360,9 @@
         "Počet balíků": 1.0,
         "Čas příjezdu": "18:16",
         "Okno příjezdu (2h)": "18:30 - 20:30",
-        "Vzdálen k další (km)": 17,
-        "Čas k další (min)": 21
+        "Vzdálen k další (km)": 21,
+        "Čas k další (min)": 26,
+        "Čas přejezdu": "26 min"
       },
       {
         "Číslo objednávky": "SLE-1026001115",
@@ -4380,10 +4382,11 @@
         "Celá_adresa": "Švabinského 658 Bílina 41801",
         "Ulice": "Švabinského 658",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "18:47",
-        "Okno příjezdu (2h)": "19:00 - 21:00",
-        "Vzdálen k další (km)": 8,
-        "Čas k další (min)": 10
+        "Čas příjezdu": "ZRUŠENO",
+        "Okno příjezdu (2h)": "-",
+        "Vzdálen k další (km)": 0,
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "SLE-1026001097",
@@ -4403,10 +4406,11 @@
         "Celá_adresa": "Husova 138 Kostomlaty pod Milešovkou 41754",
         "Ulice": "Husova 138 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "19:07",
-        "Okno příjezdu (2h)": "19:15 - 21:15",
+        "Čas příjezdu": "18:52",
+        "Okno příjezdu (2h)": "19:00 - 21:00",
         "Vzdálen k další (km)": 98,
-        "Čas k další (min)": 86
+        "Čas k další (min)": 86,
+        "Čas přejezdu": "1:26 h"
       },
       {
         "Číslo objednávky": "CÍL",
@@ -4426,15 +4430,16 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "20:43",
+        "Čas příjezdu": "20:28",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "0 min"
       }
     ],
-    "total_km": 206,
-    "total_hours": "3h 13min",
-    "total_cod": 14704,
+    "total_km": 202,
+    "total_hours": "3h 8min",
+    "total_cod": 8946.0,
     "kasac_value": 2000,
     "start_time_str": "17:00",
     "slow_mode": false,
