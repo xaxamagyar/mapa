@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.12.2026 12:44:04",
+    "Uživatel": "Ruda",
+    "Akce": "Tisk PDF",
+    "Rozvoz": "R-001 / PLZEŇ | 02.12.2026 | Řidič: AAA",
+    "Objednávka": "",
+    "Detail": "Soupis pro skladníka"
+  },
+  {
     "Čas": "02.12.2026 12:44:02",
     "Uživatel": "Ruda",
     "Akce": "Tisk PDF",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-02 | Neurčeno | Řidič: AAA",
     "Objednávka": "SLE-1026000838",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "01.10.2026 08:42:03",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-02 | Neurčeno | Řidič: AAA",
-    "Objednávka": "MAX-92602773",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
