@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.12.2026 08:18:21",
+    "Uživatel": "Ruda",
+    "Akce": "Tisk PDF",
+    "Rozvoz": "R-001 / PLZEŇ | 02.12.2026 | Řidič: AAA",
+    "Objednávka": "",
+    "Detail": "Soupis pro skladníka"
+  },
+  {
     "Čas": "02.12.2026 08:18:19",
     "Uživatel": "Ruda",
     "Akce": "Tisk PDF",
@@ -7986,14 +7994,6 @@
   {
     "Čas": "22.09.2026 09:27:28",
     "Uživatel": "Anuš",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "22.09.2026 09:23:03",
-    "Uživatel": "Páťa",
     "Akce": "Přihlášení",
     "Rozvoz": "",
     "Objednávka": "",
