@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "03.12.2026 08:16:29",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-002 / POLSKO | Neurčeno | Řidič: AAA",
+    "Objednávka": "SLE-1026001154",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "03.12.2026 08:09:20",
     "Uživatel": "Anuš",
     "Akce": "Přihlášení",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
     "Objednávka": "MAX-92602979",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "02.10.2026 10:02:52",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
-    "Objednávka": "MAX-92602740",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
