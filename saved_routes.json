@@ -4107,9 +4107,11 @@
       "SLE-1026001144": {
         "note": "",
         "addr": "Skopalíkova 3777/37 Brno-město 61500",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:06",
+        "confirmed_window": "13:15 - 15:15"
       },
       "SLE-1026001150": {
         "note": "",
