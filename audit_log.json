@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "04.12.2026 17:04:06",
+    "Uživatel": "Ruda",
+    "Akce": "Tisk PDF",
+    "Rozvoz": "R-002 / POLSKO | 04.12.2026 | Řidič: ROMAN",
+    "Objednávka": "",
+    "Detail": "Soupis pro řidiče"
+  },
+  {
     "Čas": "04.12.2026 17:03:33",
     "Uživatel": "Ruda",
     "Akce": "Přihlášení",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
     "Objednávka": "MAX-92602784",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "02.10.2026 11:18:59",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
-    "Objednávka": "MAX-92602819",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
