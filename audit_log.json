@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "04.12.2026 09:20:29",
+    "Uživatel": "Ruda",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "03.12.2026 12:45:50",
     "Uživatel": "Anuš",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
     "Objednávka": "92603034",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "02.10.2026 10:12:39",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
-    "Objednávka": "MAX-92602929",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
