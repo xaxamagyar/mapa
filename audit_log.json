@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "04.12.2026 10:48:52",
+    "Uživatel": "Ruda",
+    "Akce": "Auto odjelo",
+    "Rozvoz": "R-002 / POLSKO | 04.12.2026 | Řidič: ROMAN",
+    "Objednávka": "",
+    "Detail": "Auto naložené a vychstané opustilo sklad"
+  },
+  {
     "Čas": "04.12.2026 10:48:34",
     "Uživatel": "Ruda",
     "Akce": "Smazání",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
     "Objednávka": "MAX-92602970",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "02.10.2026 10:17:35",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R003 | Neurčeno | Řidič: AAA",
-    "Objednávka": "MAX-92602692",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
