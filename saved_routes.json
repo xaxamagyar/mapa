@@ -4399,9 +4399,11 @@
       "SLE-1026001113": {
         "note": "",
         "addr": "Košťálov 310, Košťálov 51202",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "10:12",
+        "confirmed_window": "10:15 - 12:15"
       },
       "SLE-1026001162": {
         "note": "",
