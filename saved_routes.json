@@ -4440,9 +4440,11 @@
       "SLE-1026001156": {
         "note": "",
         "addr": "Londýnská 375/61 Praha 120 00",
-        "dispatch_status": "SMS",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "14:04",
+        "confirmed_window": "14:15 - 16:15"
       }
     },
     "itinerary_data": [
