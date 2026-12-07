@@ -4385,7 +4385,7 @@
       "SLE-1026001152": {
         "note": "",
         "addr": "Libchavská 212 Dolní Libchava 470 01",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
