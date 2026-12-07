@@ -4392,7 +4392,7 @@
       "SLE-1026000954": {
         "note": "",
         "addr": "Plazy 83 Plazy 293 01",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
