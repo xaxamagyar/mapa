@@ -4367,9 +4367,11 @@
       "SLE-1026001160": {
         "note": "",
         "addr": "28.října 920/29 Teplice 41501",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "07:26",
+        "confirmed_window": "07:30 - 09:30"
       },
       "SLE-1026000939": {
         "note": "",
