@@ -4355,13 +4355,13 @@
       "SLE-1026001160",
       "SLE-1026000939",
       "SLE-1026001152",
-      "SLE-1026000954",
       "SLE-1026001113",
       "SLE-1026001162",
-      "SLE-1026001148",
       "SLE-1026001166",
       "SLE-1026001043",
-      "SLE-1026001156"
+      "MK-008",
+      "SLE-1026001156",
+      "SLE-1026000959"
     ],
     "details": {
       "SLE-1026001160": {
@@ -4369,29 +4369,18 @@
         "addr": "28.října 920/29 Teplice 41501",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "07:26",
-        "confirmed_window": "07:30 - 09:30"
+        "tt_price": 0.0
       },
       "SLE-1026000939": {
         "note": "",
         "addr": "17.listopadu 286/31 Ústí nad Labem 40010",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "07:56",
-        "confirmed_window": "08:00 - 10:00"
+        "tt_price": 0.0
       },
       "SLE-1026001152": {
         "note": "",
         "addr": "Libchavská 212 Dolní Libchava 470 01",
-        "dispatch_status": "Zrušeno",
-        "pkg_count": 1,
-        "tt_price": 0.0
-      },
-      "SLE-1026000954": {
-        "note": "",
-        "addr": "Plazy 83 Plazy 293 01",
         "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
@@ -4401,23 +4390,12 @@
         "addr": "Košťálov 310, Košťálov 51202",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "10:12",
-        "confirmed_window": "10:15 - 12:15"
+        "tt_price": 0.0
       },
       "SLE-1026001162": {
         "note": "",
         "addr": "Čistá u Horek 178 Čistá u Horek 51235",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "11:45",
-        "confirmed_window": "11:45 - 13:45"
-      },
-      "SLE-1026001148": {
-        "note": "",
-        "addr": "Pecka 320, Pecka 50782",
-        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       },
@@ -4426,27 +4404,35 @@
         "addr": "J.A.Komenského 321 Smidary 50353",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "12:54",
-        "confirmed_window": "13:00 - 15:00"
+        "tt_price": 0.0
       },
       "SLE-1026001043": {
         "note": "",
         "addr": "Tresnova 436 Svojetice 25162",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "14:18",
-        "confirmed_window": "14:30 - 16:30"
+        "tt_price": 0.0
+      },
+      "MK-008": {
+        "note": "",
+        "addr": "U michelského mlýna 399/18, Praha 4, 14000",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
       },
       "SLE-1026001156": {
         "note": "",
         "addr": "Londýnská 375/61 Praha 120 00",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "14:04",
-        "confirmed_window": "14:15 - 16:15"
+        "tt_price": 0.0
+      },
+      "SLE-1026000959": {
+        "note": "",
+        "addr": "Vítězná 2910 Kladno 27204",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
       }
     },
     "itinerary_data": [
@@ -4471,8 +4457,7 @@
         "Čas příjezdu": "06:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 101,
-        "Čas k další (min)": 86,
-        "Čas přejezdu": "1:26 h"
+        "Čas k další (min)": 86
       },
       {
         "Číslo objednávky": "SLE-1026001160",
@@ -4488,15 +4473,14 @@
         "lon": 13.82786,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Obývací stěna PERING",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "28.října 920/29 Teplice 41501",
         "Ulice": "28.října 920/29 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "07:26",
         "Okno příjezdu (2h)": "07:30 - 09:30",
         "Vzdálen k další (km)": 15,
-        "Čas k další (min)": 20,
-        "Čas přejezdu": "20 min"
+        "Čas k další (min)": 20
       },
       {
         "Číslo objednávky": "SLE-1026000939",
@@ -4512,15 +4496,14 @@
         "lon": 13.99551,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 2x Dřevěný regál RG-129 | 40 cm šířka",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "17.listopadu 286/31 Ústí nad Labem 40010",
         "Ulice": "17.listopadu 286/31 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "07:56",
         "Okno příjezdu (2h)": "08:00 - 10:00",
         "Vzdálen k další (km)": 189,
-        "Čas k další (min)": 126,
-        "Čas přejezdu": "2:06 h"
+        "Čas k další (min)": 126
       },
       {
         "Číslo objednávky": "SLE-1026001152",
@@ -4536,39 +4519,14 @@
         "lon": 14.51372,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: dub sonoma]",
-        "Status": "Naskladněno",
+        "Status": "DPD",
         "Celá_adresa": "Libchavská 212 Dolní Libchava 470 01",
         "Ulice": "Libchavská 212 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "ZRUŠENO",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "-"
-      },
-      {
-        "Číslo objednávky": "SLE-1026000954",
-        "Příjemce": "Ružena Jechumtalova Jechumtalova",
-        "Tisk_Adresa": "Plazy 83 Plazy 293 01",
-        "Město": "Plazy",
-        "PSČ": "293 01",
-        "Chyba": "",
-        "Telefon": "+420728409689",
-        "Dobírka (Kč)": "3008",
-        "Poznámka": "",
-        "lat": 50.41306,
-        "lon": 14.9769,
-        "E-shop": "Slevadoma.cz",
-        "Produkty": "<br>- 1x Jídelní stůl masiv borovice SD-01 90x60 [Varianta: Barva: Moření olše]",
-        "Status": "Naskladněno",
-        "Celá_adresa": "Plazy 83 Plazy 293 01",
-        "Ulice": "Plazy 83 nan",
-        "Počet balíků": 1.0,
-        "Čas příjezdu": "ZRUŠENO",
-        "Okno příjezdu (2h)": "-",
-        "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "-"
+        "Čas k další (min)": 0
       },
       {
         "Číslo objednávky": "SLE-1026001113",
@@ -4584,15 +4542,14 @@
         "lon": 15.39989,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dřevěná postel 90x200 cm BEZBARVÝ LAK z masivu borovice s roštem VMK3B",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Košťálov 310 Košťálov 51202",
         "Ulice": "Košťálov 310",
         "Počet balíků": 1.0,
         "Čas příjezdu": "10:12",
         "Okno příjezdu (2h)": "10:15 - 12:15",
         "Vzdálen k další (km)": 20,
-        "Čas k další (min)": 27,
-        "Čas přejezdu": "27 min"
+        "Čas k další (min)": 27
       },
       {
         "Číslo objednávky": "SLE-1026001162",
@@ -4608,39 +4565,14 @@
         "lon": 15.60821,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Rohová jídelní lavice VITEZ | dub craft / koženka šedá, bílá ( 172x127 cm )",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Čistá u Horek 178 Čistá u Horek 51235",
         "Ulice": "Čistá u Horek 178 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "10:49",
         "Okno příjezdu (2h)": "11:00 - 13:00",
         "Vzdálen k další (km)": 40,
-        "Čas k další (min)": 37,
-        "Čas přejezdu": "37 min"
-      },
-      {
-        "Číslo objednávky": "SLE-1026001148",
-        "Příjemce": "Antonín Plecháč",
-        "Tisk_Adresa": "Pecka 320, Pecka 50782",
-        "Město": "Pecka",
-        "PSČ": "50782",
-        "Chyba": "",
-        "Telefon": "+420777820623",
-        "Dobírka (Kč)": "3758",
-        "Poznámka": "",
-        "lat": 50.47972,
-        "lon": 15.62218,
-        "E-shop": "Slevadoma.cz",
-        "Produkty": "<br>- 1x Postel BESKYD 180x200 | MASIV BOROVICE [Varianta: Barva: Moření ořech]",
-        "Status": "Naskladněno",
-        "Celá_adresa": "Pecka 320 Pecka 50782",
-        "Ulice": "Pecka 320",
-        "Počet balíků": 1.0,
-        "Čas příjezdu": "ZRUŠENO",
-        "Okno příjezdu (2h)": "-",
-        "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "-"
+        "Čas k další (min)": 37
       },
       {
         "Číslo objednávky": "SLE-1026001166",
@@ -4656,15 +4588,14 @@
         "lon": 15.48094,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: bílá]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "J.A.Komenského 321 Smidary 50353",
         "Ulice": "J.A.Komenského 321 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "11:36",
         "Okno příjezdu (2h)": "11:45 - 13:45",
         "Vzdálen k další (km)": 81,
-        "Čas k další (min)": 74,
-        "Čas přejezdu": "1:14 h"
+        "Čas k další (min)": 74
       },
       {
         "Číslo objednávky": "SLE-1026001043",
@@ -4680,15 +4611,37 @@
         "lon": 14.74187,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská postel RENE se zábranou proti pádu – 120x200, 140x200, 160x200 cm s roštem [Varianta: Barva: Moření dub, Rozměr: 160 x 200 cm]<br>- 1x Skládací dřevěná stolička z masivu 33x28x28 cm",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Tresnova 436 Svojetice 25162",
         "Ulice": "Tresnova 436 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "13:00",
         "Okno příjezdu (2h)": "13:00 - 15:00",
-        "Vzdálen k další (km)": 33,
-        "Čas k další (min)": 32,
-        "Čas přejezdu": "32 min"
+        "Vzdálen k další (km)": 31,
+        "Čas k další (min)": 31
+      },
+      {
+        "Číslo objednávky": "MK-008",
+        "Příjemce": "Nela",
+        "Tisk_Adresa": "U michelského mlýna 399/18, Praha 4, 14000",
+        "Město": "",
+        "PSČ": "",
+        "Chyba": "",
+        "Telefon": "792293230",
+        "Dobírka (Kč)": "3390.0",
+        "Poznámka": "",
+        "lat": 50.057,
+        "lon": 14.45019,
+        "E-shop": "Ruční zadání",
+        "Produkty": "<br>- bojarin",
+        "Status": "Ruční",
+        "Celá_adresa": "U michelského mlýna 399/18, Praha 4, 14000",
+        "Ulice": "U michelského mlýna 399/18, Praha 4, 14000 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "13:41",
+        "Okno příjezdu (2h)": "13:45 - 15:45",
+        "Vzdálen k další (km)": 3,
+        "Čas k další (min)": 6
       },
       {
         "Číslo objednávky": "SLE-1026001156",
@@ -4704,15 +4657,37 @@
         "lon": 14.43325,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Rohová lavice SPARTAK | dub sonoma - koženka - šedá + bílá ( 172x127 cm )",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Londýnská 375/61 Praha 120 00",
         "Ulice": "Londýnská 375/61 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "13:42",
-        "Okno příjezdu (2h)": "13:45 - 15:45",
-        "Vzdálen k další (km)": 128,
-        "Čas k další (min)": 91,
-        "Čas přejezdu": "1:31 h"
+        "Čas příjezdu": "13:57",
+        "Okno příjezdu (2h)": "14:00 - 16:00",
+        "Vzdálen k další (km)": 33,
+        "Čas k další (min)": 34
+      },
+      {
+        "Číslo objednávky": "SLE-1026000959",
+        "Příjemce": "Petr Vavřina",
+        "Tisk_Adresa": "Vítězná 2910 Kladno 27204",
+        "Město": "Kladno",
+        "PSČ": "27204",
+        "Chyba": "",
+        "Telefon": "+420702649942",
+        "Dobírka (Kč)": "0",
+        "Poznámka": "",
+        "lat": 50.1411,
+        "lon": 14.07183,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Jídelní stůl masiv borovice SD-03 70x70 [Varianta: Barva: Moření olše]<br>- 2x Jídelní židle dřevěná KT-03 | masiv borovice [Varianta: Barva: Moření olše]",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Vítězná 2910 Kladno 27204",
+        "Ulice": "Vítězná 2910 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "14:41",
+        "Okno příjezdu (2h)": "14:45 - 16:45",
+        "Vzdálen k další (km)": 100,
+        "Čas k další (min)": 69
       },
       {
         "Číslo objednávky": "CÍL",
@@ -4732,16 +4707,15 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "15:23",
+        "Čas příjezdu": "16:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "0 min"
+        "Čas k další (min)": 0
       }
     ],
-    "total_km": 607,
-    "total_hours": "8h 13min",
-    "total_cod": 24451.0,
+    "total_km": 613,
+    "total_hours": "8h 30min",
+    "total_cod": 27841,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
@@ -4755,8 +4729,6 @@
     },
     "total_tt_price": 0.0,
     "sleep_after_oid": null,
-    "day2_start_time_str": "08:00",
-    "locked_by": "Anuš",
-    "locked_at": 1796672966.6937776
+    "day2_start_time_str": "08:00"
   }
 ]
