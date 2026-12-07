@@ -4376,9 +4376,11 @@
       "SLE-1026000939": {
         "note": "",
         "addr": "17.listopadu 286/31 Ústí nad Labem 40010",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "07:56",
+        "confirmed_window": "08:00 - 10:00"
       },
       "SLE-1026001152": {
         "note": "",
