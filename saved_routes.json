@@ -4375,9 +4375,11 @@
       "SLE-1026001177": {
         "note": "",
         "addr": "Na penkavce 226 Probostov 41712",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "07:45",
+        "confirmed_window": "07:45 - 09:45"
       },
       "SLE-1026000939": {
         "note": "",
