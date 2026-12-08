@@ -4369,7 +4369,7 @@
         "note": "",
         "addr": "28.října 920/29 Teplice 41501",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001177": {
@@ -4399,14 +4399,14 @@
         "note": "",
         "addr": "Košťálov 310, Košťálov 51202",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001162": {
         "note": "",
         "addr": "Čistá u Horek 178 Čistá u Horek 51235",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001166": {
@@ -4420,7 +4420,7 @@
         "note": "",
         "addr": "Tresnova 436 Svojetice 25162",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 4,
         "tt_price": 0.0
       },
       "MK-008": {
@@ -4434,14 +4434,14 @@
         "note": "",
         "addr": "Londýnská 375/61 Praha 120 00",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0
       },
       "SLE-1026000959": {
         "note": "",
         "addr": "Vítězná 2910 Kladno 27204",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0,
         "confirmed_time": "14:46",
         "confirmed_window": "15:00 - 17:00"
