@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "08.12.2026 08:54:51",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-01 / SEVER | Neurčeno | Řidič: AAA",
+    "Objednávka": "SLE-1026001177",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "08.12.2026 08:29:14",
     "Uživatel": "Anuš",
     "Akce": "Přihlášení",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
     "Objednávka": "SLE-1026000719",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "05.10.2026 12:01:15",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
-    "Objednávka": "MAX-92602403",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
