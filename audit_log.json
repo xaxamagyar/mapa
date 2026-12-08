@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "08.12.2026 08:29:14",
+    "Uživatel": "Anuš",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "07.12.2026 19:57:07",
     "Uživatel": "Anuš",
     "Akce": "Aktualizace",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
     "Objednávka": "MAX-92602403",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "05.10.2026 11:57:41",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
-    "Objednávka": "VOM-2026002323",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
