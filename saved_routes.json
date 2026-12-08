@@ -4426,7 +4426,7 @@
       "MK-008": {
         "note": "",
         "addr": "U michelského mlýna 399/18, Praha 4, 14000",
-        "dispatch_status": "",
+        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       },
@@ -4467,7 +4467,8 @@
         "Čas příjezdu": "06:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 101,
-        "Čas k další (min)": 86
+        "Čas k další (min)": 86,
+        "Čas přejezdu": "1:26 h"
       },
       {
         "Číslo objednávky": "SLE-1026001160",
@@ -4490,7 +4491,8 @@
         "Čas příjezdu": "07:26",
         "Okno příjezdu (2h)": "07:30 - 09:30",
         "Vzdálen k další (km)": 5,
-        "Čas k další (min)": 9
+        "Čas k další (min)": 9,
+        "Čas přejezdu": "9 min"
       },
       {
         "Číslo objednávky": "SLE-1026001177",
@@ -4513,7 +4515,8 @@
         "Čas příjezdu": "07:45",
         "Okno příjezdu (2h)": "07:45 - 09:45",
         "Vzdálen k další (km)": 14,
-        "Čas k další (min)": 21
+        "Čas k další (min)": 21,
+        "Čas přejezdu": "21 min"
       },
       {
         "Číslo objednávky": "SLE-1026000939",
@@ -4536,7 +4539,8 @@
         "Čas příjezdu": "08:16",
         "Okno příjezdu (2h)": "08:30 - 10:30",
         "Vzdálen k další (km)": 189,
-        "Čas k další (min)": 126
+        "Čas k další (min)": 126,
+        "Čas přejezdu": "2:06 h"
       },
       {
         "Číslo objednávky": "SLE-1026001152",
@@ -4559,7 +4563,8 @@
         "Čas příjezdu": "ZRUŠENO",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "SLE-1026001113",
@@ -4582,7 +4587,8 @@
         "Čas příjezdu": "10:32",
         "Okno příjezdu (2h)": "10:45 - 12:45",
         "Vzdálen k další (km)": 20,
-        "Čas k další (min)": 27
+        "Čas k další (min)": 27,
+        "Čas přejezdu": "27 min"
       },
       {
         "Číslo objednávky": "SLE-1026001162",
@@ -4605,7 +4611,8 @@
         "Čas příjezdu": "11:09",
         "Okno příjezdu (2h)": "11:15 - 13:15",
         "Vzdálen k další (km)": 40,
-        "Čas k další (min)": 37
+        "Čas k další (min)": 37,
+        "Čas přejezdu": "37 min"
       },
       {
         "Číslo objednávky": "SLE-1026001166",
@@ -4628,7 +4635,8 @@
         "Čas příjezdu": "11:56",
         "Okno příjezdu (2h)": "12:00 - 14:00",
         "Vzdálen k další (km)": 81,
-        "Čas k další (min)": 74
+        "Čas k další (min)": 74,
+        "Čas přejezdu": "1:14 h"
       },
       {
         "Číslo objednávky": "SLE-1026001043",
@@ -4650,8 +4658,9 @@
         "Počet balíků": 1.0,
         "Čas příjezdu": "13:20",
         "Okno příjezdu (2h)": "13:30 - 15:30",
-        "Vzdálen k další (km)": 31,
-        "Čas k další (min)": 31
+        "Vzdálen k další (km)": 33,
+        "Čas k další (min)": 32,
+        "Čas přejezdu": "32 min"
       },
       {
         "Číslo objednávky": "MK-008",
@@ -4671,10 +4680,11 @@
         "Celá_adresa": "U michelského mlýna 399/18, Praha 4, 14000",
         "Ulice": "U michelského mlýna 399/18, Praha 4, 14000 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "14:01",
-        "Okno příjezdu (2h)": "14:15 - 16:15",
-        "Vzdálen k další (km)": 3,
-        "Čas k další (min)": 6
+        "Čas příjezdu": "ZRUŠENO",
+        "Okno příjezdu (2h)": "-",
+        "Vzdálen k další (km)": 0,
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "SLE-1026001156",
@@ -4694,10 +4704,11 @@
         "Celá_adresa": "Londýnská 375/61 Praha 120 00",
         "Ulice": "Londýnská 375/61 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "14:17",
-        "Okno příjezdu (2h)": "14:30 - 16:30",
+        "Čas příjezdu": "14:02",
+        "Okno příjezdu (2h)": "14:15 - 16:15",
         "Vzdálen k další (km)": 33,
-        "Čas k další (min)": 34
+        "Čas k další (min)": 34,
+        "Čas přejezdu": "34 min"
       },
       {
         "Číslo objednávky": "SLE-1026000959",
@@ -4717,10 +4728,11 @@
         "Celá_adresa": "Vítězná 2910 Kladno 27204",
         "Ulice": "Vítězná 2910 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "15:01",
-        "Okno příjezdu (2h)": "15:15 - 17:15",
+        "Čas příjezdu": "14:46",
+        "Okno příjezdu (2h)": "15:00 - 17:00",
         "Vzdálen k další (km)": 100,
-        "Čas k další (min)": 69
+        "Čas k další (min)": 69,
+        "Čas přejezdu": "1:09 h"
       },
       {
         "Číslo objednávky": "CÍL",
@@ -4740,15 +4752,16 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "16:20",
+        "Čas příjezdu": "16:05",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "0 min"
       }
     ],
-    "total_km": 617,
-    "total_hours": "8h 40min",
-    "total_cod": 29659,
+    "total_km": 616,
+    "total_hours": "8h 35min",
+    "total_cod": 26269.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
