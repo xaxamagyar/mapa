@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "08.12.2026 16:58:56",
+    "Uživatel": "Ruda",
+    "Akce": "Aktualizace",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
+  },
+  {
     "Čas": "08.12.2026 16:58:21",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
     "Objednávka": "MAX-92602543",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "05.10.2026 12:12:23",
-    "Uživatel": "Anuš",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "ÚSTÍ-PLZEŇ | 06.10.2026 | Řidič: Lukáš",
-    "Objednávka": "VOM-2026002314",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
