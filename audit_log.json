@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "09.12.2026 14:22:08",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-002 | 11.12.2026 | Řidič: RUDA",
+    "Objednávka": "SLE-1026001151",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "09.12.2026 14:04:41",
     "Uživatel": "Anuš",
     "Akce": "Přihlášení",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
     "Objednávka": "SLE-1026000723",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "06.10.2026 13:40:37",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
-    "Objednávka": "VOM-2026002237",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
