@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "09.12.2026 13:05:16",
+    "Uživatel": "Ruda",
+    "Akce": "Aktualizace",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
+  },
+  {
     "Čas": "09.12.2026 13:02:08",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
     "Objednávka": "VOM-2026002244",
     "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "06.10.2026 13:12:12",
-    "Uživatel": "Páťa",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
   }
 ]
