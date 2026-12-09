@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "09.12.2026 13:00:20",
+    "Uživatel": "Ruda",
+    "Akce": "Aktualizace",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
+  },
+  {
     "Čas": "09.12.2026 12:54:05",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7986,14 +7994,6 @@
   {
     "Čas": "06.10.2026 12:47:02",
     "Uživatel": "Malej Luky",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "06.10.2026 10:31:45",
-    "Uživatel": "Páťa",
     "Akce": "Přihlášení",
     "Rozvoz": "",
     "Objednávka": "",
