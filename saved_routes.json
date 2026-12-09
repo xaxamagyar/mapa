@@ -4817,9 +4817,11 @@
       "SLE-1026001151": {
         "note": "",
         "addr": "Školní 136 Jankov 25703",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "09:33",
+        "confirmed_window": "09:45 - 11:45"
       },
       "SLE-1026001176": {
         "note": "",
