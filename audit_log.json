@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "09.12.2026 12:05:15",
+    "Uživatel": "Ruda",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "09.12.2026 08:58:31",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7986,14 +7994,6 @@
   {
     "Čas": "06.10.2026 08:41:14",
     "Uživatel": "Malej Luky",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "06.10.2026 08:35:06",
-    "Uživatel": "Ruda",
     "Akce": "Přihlášení",
     "Rozvoz": "",
     "Objednávka": "",
