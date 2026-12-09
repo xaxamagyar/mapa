@@ -4810,9 +4810,11 @@
       "SLE-1026001174": {
         "note": "",
         "addr": "1. Máje 203 Hrádek u Rokycan 338 42",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "07:48",
+        "confirmed_window": "08:00 - 10:00"
       },
       "SLE-1026001151": {
         "note": "",
