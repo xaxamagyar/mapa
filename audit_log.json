@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "09.12.2026 08:29:51",
+    "Uživatel": "Ruda",
+    "Akce": "Auto odjelo",
+    "Rozvoz": "R-01 / SEVER | 09.12.2026 | Řidič: RUDAS",
+    "Objednávka": "",
+    "Detail": "Auto naložené a vychstané opustilo sklad"
+  },
+  {
     "Čas": "09.12.2026 08:29:24",
     "Uživatel": "Ruda",
     "Akce": "Přihlášení",
@@ -7985,14 +7993,6 @@
   },
   {
     "Čas": "05.10.2026 16:59:55",
-    "Uživatel": "Ruda",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "05.10.2026 16:54:07",
     "Uživatel": "Ruda",
     "Akce": "Přihlášení",
     "Rozvoz": "",
