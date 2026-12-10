@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "10.12.2026 10:04:41",
+    "Uživatel": "Anuš",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "10.12.2026 09:59:13",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
     "Objednávka": "VOM-2026002325",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "06.10.2026 14:14:44",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
-    "Objednávka": "VOM-2026002469",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
