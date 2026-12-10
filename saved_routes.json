@@ -4805,7 +4805,7 @@
         "note": "",
         "addr": "nám. Generála Píky 33, Plzeň 32600",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 6,
         "tt_price": 0.0
       },
       "SLE-1026001174": {
@@ -4826,7 +4826,7 @@
         "note": "",
         "addr": "Školní 136 Jankov 25703",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001176": {
@@ -4840,7 +4840,7 @@
         "note": "",
         "addr": "Smetanova 295 Brodek u Přerova 75103",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0
       },
       "SLE-1026001180": {
