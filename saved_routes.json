@@ -6239,6 +6239,8 @@
     },
     "total_tt_price": 0.0,
     "sleep_after_oid": "SLE-1026001188",
-    "day2_start_time_str": "09:00"
+    "day2_start_time_str": "09:00",
+    "locked_by": "Ruda",
+    "locked_at": 1796936151.6552339
   }
 ]
