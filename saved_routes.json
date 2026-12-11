@@ -5960,7 +5960,7 @@
       "SLE-1026001094": {
         "note": "",
         "addr": "Prachovská 366 Jičín 50601",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
