@@ -6116,9 +6116,11 @@
       "SLE-1026001149": {
         "note": "",
         "addr": "V dílcích 1822/1, Praha 20 19300",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:52",
+        "confirmed_window": "14:00 - 16:00"
       }
     },
     "itinerary_data": [
