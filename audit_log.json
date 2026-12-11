@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "11.12.2026 11:42:13",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-003 | 15.12.2026 | Řidič: Rudas",
+    "Objednávka": "SLE-1026001102",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "11.12.2026 11:37:07",
     "Uživatel": "Anuš",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-002 ( TRUTNOV ) | 08.10.2026 | Řidič: Lukáš",
     "Objednávka": "VOM-2026002276",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "07.10.2026 10:20:11",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-002 ( TRUTNOV ) | 08.10.2026 | Řidič: Lukáš",
-    "Objednávka": "VOM-2026002354",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
