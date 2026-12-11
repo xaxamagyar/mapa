@@ -5942,9 +5942,11 @@
       "SLE-1026001189": {
         "note": "",
         "addr": "Žufanova 1098/4 Praha 163 00",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "07:40",
+        "confirmed_window": "07:45 - 09:45"
       },
       "SLE-1026001187": {
         "note": "",
