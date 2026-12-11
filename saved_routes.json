@@ -6096,7 +6096,7 @@
       "SLE-1026001122": {
         "note": "",
         "addr": "Bedricha Vaclavka 987/4, Ostrava 70030",
-        "dispatch_status": "",
+        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       },
@@ -6130,7 +6130,8 @@
         "Čas příjezdu": "15:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 142,
-        "Čas k další (min)": 129
+        "Čas k další (min)": 129,
+        "Čas přejezdu": "2:09 h"
       },
       {
         "Číslo objednávky": "SLE-1026001086",
@@ -6152,8 +6153,9 @@
         "Počet balíků": 1.0,
         "Čas příjezdu": "17:09",
         "Okno příjezdu (2h)": "17:15 - 19:15",
-        "Vzdálen k další (km)": 26,
-        "Čas k další (min)": 28
+        "Vzdálen k další (km)": 31,
+        "Čas k další (min)": 36,
+        "Čas přejezdu": "36 min"
       },
       {
         "Číslo objednávky": "SLE-1026001122",
@@ -6173,10 +6175,11 @@
         "Celá_adresa": "Bedricha Vaclavka 987/4 Ostrava 70030",
         "Ulice": "Bedricha Vaclavka 987/4",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "17:47",
-        "Okno příjezdu (2h)": "18:00 - 20:00",
-        "Vzdálen k další (km)": 19,
-        "Čas k další (min)": 22
+        "Čas příjezdu": "ZRUŠENO",
+        "Okno příjezdu (2h)": "-",
+        "Vzdálen k další (km)": 0,
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "SLE-1026001133",
@@ -6196,10 +6199,11 @@
         "Celá_adresa": "M. Kudeříkové 1278/7 Havířov 73601",
         "Ulice": "M. Kudeříkové 1278/7",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "18:19",
-        "Okno příjezdu (2h)": "18:30 - 20:30",
+        "Čas příjezdu": "17:55",
+        "Okno příjezdu (2h)": "18:00 - 20:00",
         "Vzdálen k další (km)": 15,
-        "Čas k další (min)": 20
+        "Čas k další (min)": 20,
+        "Čas přejezdu": "20 min"
       },
       {
         "Číslo objednávky": "CÍL",
@@ -6219,15 +6223,16 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "18:49",
+        "Čas příjezdu": "18:25",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "0 min"
       }
     ],
-    "total_km": 202,
-    "total_hours": "3h 19min",
-    "total_cod": 14402,
+    "total_km": 188,
+    "total_hours": "3h 5min",
+    "total_cod": 7326.0,
     "kasac_value": 2000,
     "start_time_str": "15:00",
     "slow_mode": false,
