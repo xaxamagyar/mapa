@@ -5935,7 +5935,7 @@
       "SLE-1026001117": {
         "note": "",
         "addr": "U Statku 158, Bratronice 27363",
-        "dispatch_status": "",
+        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       },
@@ -6011,7 +6011,8 @@
         "Čas příjezdu": "06:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 74,
-        "Čas k další (min)": 54
+        "Čas k další (min)": 54,
+        "Čas přejezdu": "54 min"
       },
       {
         "Číslo objednávky": "SLE-1026001185",
@@ -6033,8 +6034,9 @@
         "Počet balíků": 1.0,
         "Čas příjezdu": "06:54",
         "Okno příjezdu (2h)": "07:00 - 09:00",
-        "Vzdálen k další (km)": 43,
-        "Čas k další (min)": 34
+        "Vzdálen k další (km)": 54,
+        "Čas k další (min)": 36,
+        "Čas přejezdu": "36 min"
       },
       {
         "Číslo objednávky": "SLE-1026001117",
@@ -6054,10 +6056,11 @@
         "Celá_adresa": "U Statku 158 Bratronice 27363",
         "Ulice": "U Statku 158",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "07:38",
-        "Okno příjezdu (2h)": "07:45 - 09:45",
-        "Vzdálen k další (km)": 27,
-        "Čas k další (min)": 23
+        "Čas příjezdu": "ZRUŠENO",
+        "Okno příjezdu (2h)": "-",
+        "Vzdálen k další (km)": 0,
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "SLE-1026001189",
@@ -6077,10 +6080,11 @@
         "Celá_adresa": "Žufanova 1098/4 Praha 163 00",
         "Ulice": "Žufanova 1098/4 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "08:11",
-        "Okno příjezdu (2h)": "08:15 - 10:15",
+        "Čas příjezdu": "07:40",
+        "Okno příjezdu (2h)": "07:45 - 09:45",
         "Vzdálen k další (km)": 32,
-        "Čas k další (min)": 36
+        "Čas k další (min)": 36,
+        "Čas přejezdu": "36 min"
       },
       {
         "Číslo objednávky": "SLE-1026001187",
@@ -6100,10 +6104,11 @@
         "Celá_adresa": "Nova Ves 78 Nová Ves 25063",
         "Ulice": "Nova Ves 78 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "08:57",
-        "Okno příjezdu (2h)": "09:00 - 11:00",
+        "Čas příjezdu": "08:26",
+        "Okno příjezdu (2h)": "08:30 - 10:30",
         "Vzdálen k další (km)": 78,
-        "Čas k další (min)": 64
+        "Čas k další (min)": 64,
+        "Čas přejezdu": "1:04 h"
       },
       {
         "Číslo objednávky": "SLE-1026001094",
@@ -6123,10 +6128,11 @@
         "Celá_adresa": "Prachovská 366 Jičín 50601",
         "Ulice": "Prachovská 366 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "10:11",
-        "Okno příjezdu (2h)": "10:15 - 12:15",
+        "Čas příjezdu": "09:40",
+        "Okno příjezdu (2h)": "09:45 - 11:45",
         "Vzdálen k další (km)": 66,
-        "Čas k další (min)": 69
+        "Čas k další (min)": 69,
+        "Čas přejezdu": "1:09 h"
       },
       {
         "Číslo objednávky": "SLE-1026001183",
@@ -6146,10 +6152,11 @@
         "Celá_adresa": "Mírová 359 Žacléř 54201",
         "Ulice": "Mírová 359 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "11:30",
-        "Okno příjezdu (2h)": "11:30 - 13:30",
+        "Čas příjezdu": "10:59",
+        "Okno příjezdu (2h)": "11:00 - 13:00",
         "Vzdálen k další (km)": 127,
-        "Čas k další (min)": 124
+        "Čas k další (min)": 124,
+        "Čas přejezdu": "2:04 h"
       },
       {
         "Číslo objednávky": "SLE-1026001163",
@@ -6169,10 +6176,11 @@
         "Celá_adresa": "V Lukách 125 Zákupy 47123",
         "Ulice": "V Lukách 125",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "13:44",
-        "Okno příjezdu (2h)": "13:45 - 15:45",
+        "Čas příjezdu": "13:13",
+        "Okno příjezdu (2h)": "13:15 - 15:15",
         "Vzdálen k další (km)": 61,
-        "Čas k další (min)": 67
+        "Čas k další (min)": 67,
+        "Čas přejezdu": "1:07 h"
       },
       {
         "Číslo objednávky": "SLE-1026001102",
@@ -6192,10 +6200,11 @@
         "Celá_adresa": "RABASOVA 3197/4 Ústí nad Labem 40011",
         "Ulice": "RABASOVA 3197/4 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "15:01",
-        "Okno příjezdu (2h)": "15:15 - 17:15",
+        "Čas příjezdu": "14:30",
+        "Okno příjezdu (2h)": "14:30 - 16:30",
         "Vzdálen k další (km)": 49,
-        "Čas k další (min)": 47
+        "Čas k další (min)": 47,
+        "Čas přejezdu": "47 min"
       },
       {
         "Číslo objednávky": "SLE-1026001182",
@@ -6215,10 +6224,11 @@
         "Celá_adresa": "Zdeňka Fibicha 2619/22 Most 43401",
         "Ulice": "Zdeňka Fibicha 2619/22 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "15:58",
-        "Okno příjezdu (2h)": "16:00 - 18:00",
+        "Čas příjezdu": "15:27",
+        "Okno příjezdu (2h)": "15:30 - 17:30",
         "Vzdálen k další (km)": 83,
-        "Čas k další (min)": 70
+        "Čas k další (min)": 70,
+        "Čas přejezdu": "1:10 h"
       },
       {
         "Číslo objednávky": "CÍL",
@@ -6238,15 +6248,16 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "17:18",
+        "Čas příjezdu": "16:47",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "0 min"
       }
     ],
-    "total_km": 640,
-    "total_hours": "9h 48min",
-    "total_cod": 34067,
+    "total_km": 624,
+    "total_hours": "9h 27min",
+    "total_cod": 24090.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
