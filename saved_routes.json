@@ -5983,7 +5983,7 @@
       "SLE-1026001102": {
         "note": "",
         "addr": "RABASOVA 3197/4 Ústí nad Labem 40011",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
