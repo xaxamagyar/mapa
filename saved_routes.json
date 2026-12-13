@@ -5550,11 +5550,15 @@
       "SLE-1026001185",
       "SLE-1026001117",
       "SLE-1026001189",
+      "SLE-1026001193",
+      "SLE-1026001191",
+      "SLE-1026001197",
       "SLE-1026001187",
       "SLE-1026001094",
       "SLE-1026001183",
       "SLE-1026001163",
       "SLE-1026001102",
+      "SLE-1026001198",
       "SLE-1026001182"
     ],
     "details": {
@@ -5563,9 +5567,7 @@
         "addr": "Milostín 28 Milostín 270 04",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "06:54",
-        "confirmed_window": "07:00 - 09:00"
+        "tt_price": 0.0
       },
       "SLE-1026001117": {
         "note": "",
@@ -5579,36 +5581,49 @@
         "addr": "Žufanova 1098/4 Praha 163 00",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "07:40",
-        "confirmed_window": "07:45 - 09:45"
+        "tt_price": 0.0
+      },
+      "SLE-1026001193": {
+        "note": "",
+        "addr": "Nušlova 61 Praha 13 15800",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
+      },
+      "SLE-1026001191": {
+        "note": "",
+        "addr": "Uralska 687/3 Praha 16000",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
+      },
+      "SLE-1026001197": {
+        "note": "",
+        "addr": "Waltariho 1155/6 Praha 98 198 00",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
       },
       "SLE-1026001187": {
         "note": "",
         "addr": "Nova Ves 78 Nová Ves 25063",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "08:26",
-        "confirmed_window": "08:30 - 10:30"
+        "tt_price": 0.0
       },
       "SLE-1026001094": {
         "note": "",
         "addr": "Prachovská 366 Jičín 50601",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "09:40",
-        "confirmed_window": "09:45 - 11:45"
+        "tt_price": 0.0
       },
       "SLE-1026001183": {
         "note": "",
         "addr": "Mírová 359 Žacléř 54201",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "10:59",
-        "confirmed_window": "11:00 - 13:00"
+        "tt_price": 0.0
       },
       "SLE-1026001163": {
         "note": "",
@@ -5622,18 +5637,21 @@
         "addr": "RABASOVA 3197/4 Ústí nad Labem 40011",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "14:30",
-        "confirmed_window": "14:30 - 16:30"
+        "tt_price": 0.0
+      },
+      "SLE-1026001198": {
+        "note": "",
+        "addr": "Kreta 322 Terezín 41155",
+        "dispatch_status": "",
+        "pkg_count": 1,
+        "tt_price": 0.0
       },
       "SLE-1026001182": {
         "note": "",
         "addr": "Zdeňka Fibicha 2619/22 Most 43401",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0,
-        "confirmed_time": "15:27",
-        "confirmed_window": "15:30 - 17:30"
+        "tt_price": 0.0
       }
     },
     "itinerary_data": [
@@ -5658,8 +5676,7 @@
         "Čas příjezdu": "06:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 74,
-        "Čas k další (min)": 54,
-        "Čas přejezdu": "54 min"
+        "Čas k další (min)": 54
       },
       {
         "Číslo objednávky": "SLE-1026001185",
@@ -5675,15 +5692,14 @@
         "lon": 13.66941,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: dub tacho]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Milostín 28 Milostín 270 04",
         "Ulice": "Milostín 28 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "06:54",
         "Okno příjezdu (2h)": "07:00 - 09:00",
         "Vzdálen k další (km)": 54,
-        "Čas k další (min)": 36,
-        "Čas přejezdu": "36 min"
+        "Čas k další (min)": 36
       },
       {
         "Číslo objednávky": "SLE-1026001117",
@@ -5706,8 +5722,7 @@
         "Čas příjezdu": "ZRUŠENO",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "-"
+        "Čas k další (min)": 0
       },
       {
         "Číslo objednávky": "SLE-1026001189",
@@ -5723,15 +5738,83 @@
         "lon": 14.30897,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: dub sonoma]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Žufanova 1098/4 Praha 163 00",
         "Ulice": "Žufanova 1098/4 nan",
         "Počet balíků": 1.0,
         "Čas příjezdu": "07:40",
         "Okno příjezdu (2h)": "07:45 - 09:45",
-        "Vzdálen k další (km)": 32,
-        "Čas k další (min)": 36,
-        "Čas přejezdu": "36 min"
+        "Vzdálen k další (km)": 5,
+        "Čas k další (min)": 7
+      },
+      {
+        "Číslo objednávky": "SLE-1026001193",
+        "Příjemce": "Daniela Písaříková",
+        "Tisk_Adresa": "Nušlova 61 Praha 13 15800",
+        "Město": "Praha 13",
+        "PSČ": "15800",
+        "Chyba": "",
+        "Telefon": "+420737730693",
+        "Dobírka (Kč)": "3758",
+        "Poznámka": "",
+        "lat": 50.05408,
+        "lon": 14.34664,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm - ořech",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Nušlova 61 Praha 13 15800",
+        "Ulice": "Nušlova 61 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "07:57",
+        "Okno příjezdu (2h)": "08:00 - 10:00",
+        "Vzdálen k další (km)": 10,
+        "Čas k další (min)": 16
+      },
+      {
+        "Číslo objednávky": "SLE-1026001191",
+        "Příjemce": "Kristina Draškovič",
+        "Tisk_Adresa": "Uralska 687/3 Praha 16000",
+        "Město": "Praha",
+        "PSČ": "16000",
+        "Chyba": "",
+        "Telefon": "+420732693861",
+        "Dobírka (Kč)": "3758",
+        "Poznámka": "",
+        "lat": 50.10215,
+        "lon": 14.40158,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: ořech - tmavý]",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Uralska 687/3 Praha 16000",
+        "Ulice": "Uralska 687/3 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "08:23",
+        "Okno příjezdu (2h)": "08:30 - 10:30",
+        "Vzdálen k další (km)": 16,
+        "Čas k další (min)": 21
+      },
+      {
+        "Číslo objednávky": "SLE-1026001197",
+        "Příjemce": "Irina Rastopšina",
+        "Tisk_Adresa": "Waltariho 1155/6 Praha 98 198 00",
+        "Město": "Praha 98",
+        "PSČ": "198 00",
+        "Chyba": "",
+        "Telefon": "+420774089764",
+        "Dobírka (Kč)": "0",
+        "Poznámka": "",
+        "lat": 50.10828,
+        "lon": 14.52356,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem - barva bílá",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Waltariho 1155/6 Praha 98 198 00",
+        "Ulice": "Waltariho 1155/6 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "08:54",
+        "Okno příjezdu (2h)": "09:00 - 11:00",
+        "Vzdálen k další (km)": 19,
+        "Čas k další (min)": 22
       },
       {
         "Číslo objednávky": "SLE-1026001187",
@@ -5747,15 +5830,14 @@
         "lon": 14.54197,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: bílá]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Nova Ves 78 Nová Ves 25063",
         "Ulice": "Nova Ves 78 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "08:26",
-        "Okno příjezdu (2h)": "08:30 - 10:30",
+        "Čas příjezdu": "09:26",
+        "Okno příjezdu (2h)": "09:30 - 11:30",
         "Vzdálen k další (km)": 78,
-        "Čas k další (min)": 64,
-        "Čas přejezdu": "1:04 h"
+        "Čas k další (min)": 64
       },
       {
         "Číslo objednávky": "SLE-1026001094",
@@ -5771,15 +5853,14 @@
         "lon": 15.34532,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dřevěná postel 80x200 masiv borovice - LK13B [Varianta: Barva: Bezbarvý lak]<br>- 1x Výroba atypu +20%",
-        "Status": "Na cestě",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Prachovská 366 Jičín 50601",
         "Ulice": "Prachovská 366 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "09:40",
-        "Okno příjezdu (2h)": "09:45 - 11:45",
+        "Čas příjezdu": "10:40",
+        "Okno příjezdu (2h)": "10:45 - 12:45",
         "Vzdálen k další (km)": 66,
-        "Čas k další (min)": 69,
-        "Čas přejezdu": "1:09 h"
+        "Čas k další (min)": 69
       },
       {
         "Číslo objednávky": "SLE-1026001183",
@@ -5795,15 +5876,14 @@
         "lon": 15.90922,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dětská patrová postel se zásuvkami MODUS-3, 80 x 190 cm | dub sonoma",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Mírová 359 Žacléř 54201",
         "Ulice": "Mírová 359 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "10:59",
-        "Okno příjezdu (2h)": "11:00 - 13:00",
+        "Čas příjezdu": "11:59",
+        "Okno příjezdu (2h)": "12:00 - 14:00",
         "Vzdálen k další (km)": 127,
-        "Čas k další (min)": 124,
-        "Čas přejezdu": "2:04 h"
+        "Čas k další (min)": 124
       },
       {
         "Číslo objednávky": "SLE-1026001163",
@@ -5823,11 +5903,10 @@
         "Celá_adresa": "V Lukách 125 Zákupy 47123",
         "Ulice": "V Lukách 125",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "13:13",
-        "Okno příjezdu (2h)": "13:15 - 15:15",
+        "Čas příjezdu": "14:13",
+        "Okno příjezdu (2h)": "14:15 - 16:15",
         "Vzdálen k další (km)": 61,
-        "Čas k další (min)": 67,
-        "Čas přejezdu": "1:07 h"
+        "Čas k další (min)": 67
       },
       {
         "Číslo objednávky": "SLE-1026001102",
@@ -5843,15 +5922,37 @@
         "lon": 14.05414,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Dřevěná postel 90x200 masiv borovice - LK11B [Varianta: Barva: Moření dub]",
-        "Status": "Na cestě",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "RABASOVA 3197/4 Ústí nad Labem 40011",
         "Ulice": "RABASOVA 3197/4 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "14:30",
-        "Okno příjezdu (2h)": "14:30 - 16:30",
-        "Vzdálen k další (km)": 49,
-        "Čas k další (min)": 47,
-        "Čas přejezdu": "47 min"
+        "Čas příjezdu": "15:30",
+        "Okno příjezdu (2h)": "15:30 - 17:30",
+        "Vzdálen k další (km)": 39,
+        "Čas k další (min)": 34
+      },
+      {
+        "Číslo objednávky": "SLE-1026001198",
+        "Příjemce": "Зіта Егрі",
+        "Tisk_Adresa": "Kreta 322 Terezín 41155",
+        "Město": "Terezín",
+        "PSČ": "41155",
+        "Chyba": "",
+        "Telefon": "+420733759025",
+        "Dobírka (Kč)": "3048",
+        "Poznámka": "",
+        "lat": 50.50844,
+        "lon": 14.14615,
+        "E-shop": "Slevadoma.cz",
+        "Produkty": "<br>- 1x Skládací stůl KN-07 + 4 kusy taburet T-3 EKO wenge",
+        "Status": "Naskladněno",
+        "Celá_adresa": "Kreta 322 Terezín 41155",
+        "Ulice": "Kreta 322 nan",
+        "Počet balíků": 1.0,
+        "Čas příjezdu": "16:14",
+        "Okno příjezdu (2h)": "16:15 - 18:15",
+        "Vzdálen k další (km)": 46,
+        "Čas k další (min)": 45
       },
       {
         "Číslo objednávky": "SLE-1026001182",
@@ -5867,15 +5968,14 @@
         "lon": 13.63393,
         "E-shop": "Slevadoma.cz",
         "Produkty": "<br>- 1x Přebalovací komoda K-3+3 2v1 s rozkládacím pultem, 80 × 95 cm, hloubka 43–73 cm [Varianta: Barva: dub kraft - bílý]",
-        "Status": "Naskladněno",
+        "Status": "ROZVOZ ( P )",
         "Celá_adresa": "Zdeňka Fibicha 2619/22 Most 43401",
         "Ulice": "Zdeňka Fibicha 2619/22 nan",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "15:27",
-        "Okno příjezdu (2h)": "15:30 - 17:30",
+        "Čas příjezdu": "17:09",
+        "Okno příjezdu (2h)": "17:15 - 19:15",
         "Vzdálen k další (km)": 83,
-        "Čas k další (min)": 70,
-        "Čas přejezdu": "1:10 h"
+        "Čas k další (min)": 70
       },
       {
         "Číslo objednávky": "CÍL",
@@ -5895,16 +5995,15 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "16:47",
+        "Čas příjezdu": "18:29",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0,
-        "Čas přejezdu": "0 min"
+        "Čas k další (min)": 0
       }
     ],
-    "total_km": 624,
-    "total_hours": "9h 27min",
-    "total_cod": 23330.0,
+    "total_km": 678,
+    "total_hours": "10h 29min",
+    "total_cod": 33894,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
@@ -5918,8 +6017,6 @@
     },
     "total_tt_price": 0.0,
     "sleep_after_oid": null,
-    "day2_start_time_str": "08:00",
-    "locked_by": "Ruda",
-    "locked_at": 1797189620.0634375
+    "day2_start_time_str": "08:00"
   }
 ]
