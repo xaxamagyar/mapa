@@ -5711,7 +5711,7 @@
       "SLE-1026001190": {
         "note": "",
         "addr": "V Rybníčkách 512 Tlučná 33026",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
