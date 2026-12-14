@@ -5666,9 +5666,11 @@
       "SLE-1026001197": {
         "note": "",
         "addr": "Waltariho 1155/6 Praha 98 198 00",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "08:54",
+        "confirmed_window": "09:00 - 11:00"
       },
       "SLE-1026001187": {
         "note": "",
