@@ -5650,9 +5650,11 @@
       "SLE-1026001030": {
         "note": "",
         "addr": "Bayerova 14 Brno 60200",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:27",
+        "confirmed_window": "13:30 - 15:30"
       },
       "REKL-1026000955": {
         "note": "",
