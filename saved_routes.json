@@ -5680,7 +5680,7 @@
         "tt_price": 0.0
       },
       "SLE-1026001094": {
-        "note": "",
+        "note": "Volat 702 055 510",
         "addr": "Prachovská 366 Jičín 50601",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -5916,7 +5916,7 @@
         "Chyba": "",
         "Telefon": "+420730260733",
         "Dobírka (Kč)": "3040.0",
-        "Poznámka": "",
+        "Poznámka": "Volat 702 055 510",
         "lat": 50.44224,
         "lon": 15.34532,
         "E-shop": "Slevadoma.cz",
@@ -6071,7 +6071,7 @@
     ],
     "total_km": 678,
     "total_hours": "10h 29min",
-    "total_cod": 33894,
+    "total_cod": 33894.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
