@@ -846,6 +846,17 @@
       "phone": "+420608358005",
       "geisDeliveryPriceToPay": "0.0",
       "statusName": "Ruční"
+    },
+    {
+      "id": "REKL-1026000955",
+      "eshop": "Ruční zadání",
+      "deliveryFullName": "Pavla Šebestová",
+      "deliveryStreet": "Nové sady 586/22, Brno, 60200",
+      "deliveryCity": "",
+      "deliveryZip": "",
+      "phone": "+420731012072",
+      "geisDeliveryPriceToPay": "0.0",
+      "statusName": "Ruční"
     }
   ],
   "products": {
@@ -925,6 +936,7 @@
     "1026000945-N": "<br>- 2x Patrová postel TEEMO KIDBED FIVE + rošt ( 90x180 )",
     "MK-008": "<br>- bojarin",
     "MK-0239": "<br>- bojarin",
-    "REK-1026001110": "<br>- Věšák na oblečení | Panelový věšák WHOMP"
+    "REK-1026001110": "<br>- Věšák na oblečení | Panelový věšák WHOMP",
+    "REKL-1026000955": "<br>- 1x stažení matrace"
   }
 }
