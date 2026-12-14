@@ -5710,9 +5710,11 @@
       "SLE-1026001198": {
         "note": "",
         "addr": "Kreta 322 Terezín 41155",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "16:14",
+        "confirmed_window": "16:15 - 18:15"
       },
       "SLE-1026001182": {
         "note": "",
