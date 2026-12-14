@@ -5718,9 +5718,11 @@
       "SLE-1026001145": {
         "note": "",
         "addr": "Hostíčkov 38, Chodová Planá 34813",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "15:49",
+        "confirmed_window": "16:00 - 18:00"
       }
     },
     "itinerary_data": [
