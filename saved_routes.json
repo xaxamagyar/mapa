@@ -5696,7 +5696,7 @@
       "SLE-1026001163": {
         "note": "",
         "addr": "V Lukách 125, Zákupy 47123",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
