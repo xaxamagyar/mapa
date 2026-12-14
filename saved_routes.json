@@ -5716,7 +5716,7 @@
         "tt_price": 0.0
       },
       "SLE-1026001145": {
-        "note": "",
+        "note": "dodat k 18.00 hodině dělá v Plzni",
         "addr": "Hostíčkov 38, Chodová Planá 34813",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -6056,8 +6056,8 @@
         "PSČ": "34813",
         "Chyba": "",
         "Telefon": "+420605079272",
-        "Dobírka (Kč)": "0",
-        "Poznámka": "",
+        "Dobírka (Kč)": "4130.0",
+        "Poznámka": "dodat k 18.00 hodině dělá v Plzni",
         "lat": 49.90274,
         "lon": 12.82419,
         "E-shop": "Slevadoma.cz",
@@ -6097,7 +6097,7 @@
     ],
     "total_km": 1020,
     "total_hours": "13h 40min",
-    "total_cod": 77323.0,
+    "total_cod": 81453.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
