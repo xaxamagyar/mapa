@@ -5139,7 +5139,7 @@
         "confirmed_window": "08:00 - 10:00"
       },
       "SLE-1026001191": {
-        "note": "",
+        "note": "volat půl hodiny dopředu",
         "addr": "Uralska 687/3 Praha 16000",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -5333,7 +5333,7 @@
         "Chyba": "",
         "Telefon": "+420732693861",
         "Dobírka (Kč)": "3758",
-        "Poznámka": "",
+        "Poznámka": "volat půl hodiny dopředu",
         "lat": 50.10215,
         "lon": 14.40158,
         "E-shop": "Slevadoma.cz",
