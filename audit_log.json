@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "14.12.2026 11:52:35",
+    "Uživatel": "Ruda",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-04 | 17.12.2026 - 18.12.2026 | Řidič: RUDA",
+    "Objednávka": "SLE-1026001121",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "14.12.2026 11:49:44",
     "Uživatel": "Ruda",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7986,14 +7994,6 @@
   {
     "Čas": "08.10.2026 09:06:54",
     "Uživatel": "Páťa",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "08.10.2026 08:22:36",
-    "Uživatel": "Malej Luky",
     "Akce": "Přihlášení",
     "Rozvoz": "",
     "Objednávka": "",
