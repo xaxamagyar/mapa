@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "14.12.2026 14:25:44",
+    "Uživatel": "Ruda",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-003 | 15.12.2026 | Řidič: Rudas",
+    "Objednávka": "SLE-1026001163",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "14.12.2026 13:26:57",
     "Uživatel": "Ruda",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-005 ( SEVER ) | 10.10.2026 | Řidič: RUDAS",
     "Objednávka": "SLE-1026000753",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "08.10.2026 12:26:32",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-005 ( SEVER ) | 10.10.2026 | Řidič: RUDAS",
-    "Objednávka": "SLE-1026000755",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
