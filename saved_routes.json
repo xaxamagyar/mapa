@@ -5711,9 +5711,11 @@
       "SLE-1026001190": {
         "note": "",
         "addr": "V Rybníčkách 512 Tlučná 33026",
-        "dispatch_status": "SMS",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "14:51",
+        "confirmed_window": "15:00 - 17:00"
       },
       "SLE-1026001145": {
         "note": "dodat k 18.00 hodině dělá v Plzni",
