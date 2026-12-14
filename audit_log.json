@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "14.12.2026 09:46:50",
+    "Uživatel": "Ruda",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-003 | 15.12.2026 | Řidič: Rudas",
+    "Objednávka": "SLE-1026001193",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "14.12.2026 08:26:51",
     "Uživatel": "Ruda",
     "Akce": "Aktualizace",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-002 ( TRUTNOV ) | 08.10.2026 | Řidič: Lukáš",
     "Objednávka": "MAX-92602569",
     "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "07.10.2026 13:36:47",
-    "Uživatel": "Malej Luky",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
   }
 ]
