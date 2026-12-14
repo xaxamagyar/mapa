@@ -5683,35 +5683,35 @@
         "note": "Volat 702 055 510",
         "addr": "Prachovská 366 Jičín 50601",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001183": {
         "note": "",
         "addr": "Mírová 359 Žacléř 54201",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001163": {
         "note": "",
         "addr": "V Lukách 125, Zákupy 47123",
         "dispatch_status": "SMS",
-        "pkg_count": 1,
+        "pkg_count": 6,
         "tt_price": 0.0
       },
       "SLE-1026001102": {
         "note": "",
         "addr": "RABASOVA 3197/4 Ústí nad Labem 40011",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001198": {
         "note": "",
         "addr": "Kreta 322 Terezín 41155",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0,
         "confirmed_time": "16:14",
         "confirmed_window": "16:15 - 18:15"
