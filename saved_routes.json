@@ -5693,9 +5693,11 @@
       "SLE-1026001158": {
         "note": "",
         "addr": "Nová 1991/30 České Budějovice 370 01",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "12:12",
+        "confirmed_window": "12:15 - 14:15"
       },
       "SLE-1026001159": {
         "note": "",
