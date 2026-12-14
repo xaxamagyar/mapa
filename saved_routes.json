@@ -5668,9 +5668,11 @@
       "SLE-1026001188": {
         "note": "",
         "addr": "Hybešova 30 Brno 60200",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:56",
+        "confirmed_window": "14:00 - 16:00"
       },
       "SLE-1026001116": {
         "note": "",
