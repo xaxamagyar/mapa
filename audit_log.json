@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "14.12.2026 10:11:22",
+    "Uživatel": "Ruda",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "R-003 | 15.12.2026 | Řidič: Rudas",
+    "Objednávka": "SLE-1026001198",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "14.12.2026 09:50:19",
     "Uživatel": "Ruda",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7988,14 +7996,6 @@
     "Uživatel": "Velkej Luky",
     "Akce": "Auto odjelo",
     "Rozvoz": "R-002 ( TRUTNOV ) | 08.10.2026 | Řidič: Lukáš",
-    "Objednávka": "",
-    "Detail": "Auto naložené a vychstané opustilo sklad"
-  },
-  {
-    "Čas": "07.10.2026 14:22:37",
-    "Uživatel": "Velkej Luky",
-    "Akce": "Auto odjelo",
-    "Rozvoz": "R-003 ( DVOUDENKA - TOS ) | 08.10.2026 - 09.10.2026 | Řidič: RUDA",
     "Objednávka": "",
     "Detail": "Auto naložené a vychstané opustilo sklad"
   }
