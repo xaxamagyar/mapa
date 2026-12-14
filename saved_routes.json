@@ -5621,7 +5621,7 @@
         "confirmed_window": "09:15 - 11:15"
       },
       "SLE-1026001120": {
-        "note": "",
+        "note": "Do sklepa",
         "addr": "Slovenská 652, Chrudim 53705",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -5785,8 +5785,8 @@
         "PSČ": "53705",
         "Chyba": "",
         "Telefon": "+420774523155",
-        "Dobírka (Kč)": "9977",
-        "Poznámka": "",
+        "Dobírka (Kč)": "9977.0",
+        "Poznámka": "Do sklepa",
         "lat": 49.9526,
         "lon": 15.80858,
         "E-shop": "Slevadoma.cz",
@@ -6079,7 +6079,7 @@
     ],
     "total_km": 1020,
     "total_hours": "13h 40min",
-    "total_cod": 77323,
+    "total_cod": 77323.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
