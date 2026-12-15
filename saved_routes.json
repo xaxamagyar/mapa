@@ -5718,7 +5718,7 @@
       "SLE-1026001145": {
         "note": "dodat k 18.00 hodině dělá v Plzni",
         "addr": "Hostíčkov 38, Chodová Planá 34813",
-        "dispatch_status": "Potvrzeno",
+        "dispatch_status": "Zrušeno",
         "pkg_count": 1,
         "tt_price": 0.0
       }
@@ -5745,7 +5745,8 @@
         "Čas příjezdu": "06:00",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 108,
-        "Čas k další (min)": 73
+        "Čas k další (min)": 73,
+        "Čas přejezdu": "1:13 h"
       },
       {
         "Číslo objednávky": "SLE-1026001117",
@@ -5768,7 +5769,8 @@
         "Čas příjezdu": "07:13",
         "Okno příjezdu (2h)": "07:15 - 09:15",
         "Vzdálen k další (km)": 150,
-        "Čas k další (min)": 105
+        "Čas k další (min)": 105,
+        "Čas přejezdu": "1:45 h"
       },
       {
         "Číslo objednávky": "SLE-1026001121",
@@ -5791,7 +5793,8 @@
         "Čas příjezdu": "09:08",
         "Okno příjezdu (2h)": "09:15 - 11:15",
         "Vzdálen k další (km)": 41,
-        "Čas k další (min)": 32
+        "Čas k další (min)": 32,
+        "Čas přejezdu": "32 min"
       },
       {
         "Číslo objednávky": "SLE-1026001120",
@@ -5814,7 +5817,8 @@
         "Čas příjezdu": "09:50",
         "Okno příjezdu (2h)": "10:00 - 12:00",
         "Vzdálen k další (km)": 75,
-        "Čas k další (min)": 79
+        "Čas k další (min)": 79,
+        "Čas přejezdu": "1:19 h"
       },
       {
         "Číslo objednávky": "SLE-1026001119",
@@ -5837,7 +5841,8 @@
         "Čas příjezdu": "11:19",
         "Okno příjezdu (2h)": "11:30 - 13:30",
         "Vzdálen k další (km)": 88,
-        "Čas k další (min)": 91
+        "Čas k další (min)": 91,
+        "Čas přejezdu": "1:31 h"
       },
       {
         "Číslo objednávky": "SLE-1026001106",
@@ -5860,7 +5865,8 @@
         "Čas příjezdu": "13:00",
         "Okno příjezdu (2h)": "13:00 - 15:00",
         "Vzdálen k další (km)": 23,
-        "Čas k další (min)": 25
+        "Čas k další (min)": 25,
+        "Čas přejezdu": "25 min"
       },
       {
         "Číslo objednávky": "SLE-1026001132",
@@ -5883,7 +5889,8 @@
         "Čas příjezdu": "13:35",
         "Okno příjezdu (2h)": "13:45 - 15:45",
         "Vzdálen k další (km)": 7,
-        "Čas k další (min)": 11
+        "Čas k další (min)": 11,
+        "Čas přejezdu": "11 min"
       },
       {
         "Číslo objednávky": "SLE-1026001030",
@@ -5906,7 +5913,8 @@
         "Čas příjezdu": "13:56",
         "Okno příjezdu (2h)": "14:00 - 16:00",
         "Vzdálen k další (km)": 7,
-        "Čas k další (min)": 12
+        "Čas k další (min)": 12,
+        "Čas přejezdu": "12 min"
       },
       {
         "Číslo objednávky": "SLE-1026001196",
@@ -5929,7 +5937,8 @@
         "Čas příjezdu": "14:18",
         "Okno příjezdu (2h)": "14:30 - 16:30",
         "Vzdálen k další (km)": 6,
-        "Čas k další (min)": 8
+        "Čas k další (min)": 8,
+        "Čas přejezdu": "8 min"
       },
       {
         "Číslo objednávky": "REKL-1026000955",
@@ -5952,7 +5961,8 @@
         "Čas příjezdu": "14:36",
         "Okno příjezdu (2h)": "14:45 - 16:45",
         "Vzdálen k další (km)": 1,
-        "Čas k další (min)": 3
+        "Čas k další (min)": 3,
+        "Čas přejezdu": "3 min"
       },
       {
         "Číslo objednávky": "SLE-1026001188",
@@ -5975,7 +5985,8 @@
         "Čas příjezdu": "14:49",
         "Okno příjezdu (2h)": "15:00 - 17:00",
         "Vzdálen k další (km)": 131,
-        "Čas k další (min)": 78
+        "Čas k další (min)": 78,
+        "Čas přejezdu": "1:18 h"
       },
       {
         "Číslo objednávky": "SLE-1026001116",
@@ -5998,7 +6009,8 @@
         "Čas příjezdu": "10:18",
         "Okno příjezdu (2h)": "10:30 - 12:30",
         "Vzdálen k další (km)": 61,
-        "Čas k další (min)": 52
+        "Čas k další (min)": 52,
+        "Čas přejezdu": "52 min"
       },
       {
         "Číslo objednávky": "SLE-1026001184",
@@ -6021,7 +6033,8 @@
         "Čas příjezdu": "11:20",
         "Okno příjezdu (2h)": "11:30 - 13:30",
         "Vzdálen k další (km)": 60,
-        "Čas k další (min)": 43
+        "Čas k další (min)": 43,
+        "Čas přejezdu": "43 min"
       },
       {
         "Číslo objednávky": "SLE-1026001158",
@@ -6044,7 +6057,8 @@
         "Čas příjezdu": "12:13",
         "Okno příjezdu (2h)": "12:15 - 14:15",
         "Vzdálen k další (km)": 58,
-        "Čas k další (min)": 53
+        "Čas k další (min)": 53,
+        "Čas přejezdu": "53 min"
       },
       {
         "Číslo objednávky": "SLE-1026001159",
@@ -6067,7 +6081,8 @@
         "Čas příjezdu": "13:16",
         "Okno příjezdu (2h)": "13:30 - 15:30",
         "Vzdálen k další (km)": 94,
-        "Čas k další (min)": 83
+        "Čas k další (min)": 83,
+        "Čas přejezdu": "1:23 h"
       },
       {
         "Číslo objednávky": "SLE-1026001190",
@@ -6089,8 +6104,9 @@
         "Počet balíků": 1.0,
         "Čas příjezdu": "14:49",
         "Okno příjezdu (2h)": "15:00 - 17:00",
-        "Vzdálen k další (km)": 63,
-        "Čas k další (min)": 48
+        "Vzdálen k další (km)": 83,
+        "Čas k další (min)": 72,
+        "Čas přejezdu": "1:12 h"
       },
       {
         "Číslo objednávky": "SLE-1026001145",
@@ -6110,10 +6126,11 @@
         "Celá_adresa": "Hostíčkov 38 Chodová Planá 34813",
         "Ulice": "Hostíčkov 38",
         "Počet balíků": 1.0,
-        "Čas příjezdu": "15:47",
-        "Okno příjezdu (2h)": "16:00 - 18:00",
-        "Vzdálen k další (km)": 69,
-        "Čas k další (min)": 55
+        "Čas příjezdu": "ZRUŠENO",
+        "Okno příjezdu (2h)": "-",
+        "Vzdálen k další (km)": 0,
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "-"
       },
       {
         "Číslo objednávky": "CÍL",
@@ -6133,15 +6150,16 @@
         "Celá_adresa": NaN,
         "Ulice": NaN,
         "Počet balíků": NaN,
-        "Čas příjezdu": "16:52",
+        "Čas příjezdu": "16:11",
         "Okno příjezdu (2h)": "-",
         "Vzdálen k další (km)": 0,
-        "Čas k další (min)": 0
+        "Čas k další (min)": 0,
+        "Čas přejezdu": "0 min"
       }
     ],
-    "total_km": 1042,
-    "total_hours": "14h 11min",
-    "total_cod": 81453,
+    "total_km": 993,
+    "total_hours": "13h 40min",
+    "total_cod": 77323.0,
     "kasac_value": 2000,
     "start_time_str": "06:00",
     "slow_mode": false,
