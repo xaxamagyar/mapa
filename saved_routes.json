@@ -5658,7 +5658,7 @@
         "tt_price": 0.0
       },
       "SLE-1026001196": {
-        "note": "",
+        "note": "Max. do 16 hodin",
         "addr": "Vlárská 2 Brno 627 00",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -5925,7 +5925,7 @@
         "Chyba": "",
         "Telefon": "+420602961409",
         "Dobírka (Kč)": "0.0",
-        "Poznámka": "",
+        "Poznámka": "Max. do 16 hodin",
         "lat": 49.1823,
         "lon": 16.67476,
         "E-shop": "Slevadoma.cz",
