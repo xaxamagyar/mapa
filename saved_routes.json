@@ -5683,9 +5683,11 @@
       "SLE-1026001116": {
         "note": "",
         "addr": "Nad Rybnikem 338, Košetice 39422",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "10:18",
+        "confirmed_window": "10:30 - 12:30"
       },
       "SLE-1026001184": {
         "note": "",
