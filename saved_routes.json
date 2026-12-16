@@ -5721,8 +5721,10 @@
       "SLE-1026001208": {
         "note": "",
         "addr": "Na Výhledy , 1212 Vejprnice 330 27",
-        "dispatch_status": "",
-        "pkg_count": 1
+        "dispatch_status": "Potvrzeno",
+        "pkg_count": 1,
+        "confirmed_time": "15:13",
+        "confirmed_window": "15:15 - 17:15"
       }
     },
     "itinerary_data": [
