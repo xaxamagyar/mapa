@@ -5715,7 +5715,7 @@
       "SLE-1026001207": {
         "note": "",
         "addr": "Hodoninska 1047/51 Plzeň 323 00",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1
       },
       "SLE-1026001208": {
