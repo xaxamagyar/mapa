@@ -5611,49 +5611,49 @@
         "note": "",
         "addr": "U Statku 158, Bratronice 27363",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001121": {
         "note": "",
         "addr": "Těchlovice 137, Těchlovice 50322",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001120": {
         "note": "Do sklepa",
         "addr": "Slovenská 652, Chrudim 53705",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001119": {
         "note": "",
         "addr": "Mistrovice 156, Jablonné nad Orlicí 56164",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 7,
         "tt_price": 0.0
       },
       "SLE-1026001106": {
         "note": "",
         "addr": "757/8 Wolkerova Blansko 678 01",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0
       },
       "SLE-1026001132": {
         "note": "",
         "addr": "bratří Křičků 40, Brno 62100",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001030": {
         "note": "",
         "addr": "Bayerova 14 Brno 60200",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001196": {
@@ -5681,7 +5681,7 @@
         "note": "",
         "addr": "Nad Rybnikem 338, Košetice 39422",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001184": {
@@ -5695,7 +5695,7 @@
         "note": "",
         "addr": "Nová 1991/30 České Budějovice 370 01",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 5,
         "tt_price": 0.0
       },
       "SLE-1026001159": {
@@ -5709,14 +5709,14 @@
         "note": "",
         "addr": "V Rybníčkách 512 Tlučná 33026",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0
       },
       "SLE-1026001207": {
         "note": "",
         "addr": "Hodoninska 1047/51 Plzeň 323 00",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "confirmed_time": "14:49",
         "confirmed_window": "15:00 - 17:00"
       },
