@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "18.12.2026 20:45:00",
+    "Uživatel": "Ruda",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "18.12.2026 07:37:51",
     "Uživatel": "Ruda",
     "Akce": "Auto odjelo",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "",
     "Objednávka": "",
     "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "09.10.2026 12:41:40",
-    "Uživatel": "Velkej Luky",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-005 ( SEVER ) | 10.10.2026 | Řidič: RUDAS",
-    "Objednávka": "SLE-1026000755",
-    "Detail": "Zákazník může objednávku převzít"
   }
 ]
