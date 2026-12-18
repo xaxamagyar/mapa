@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "18.12.2026 07:37:51",
+    "Uživatel": "Ruda",
+    "Akce": "Auto odjelo",
+    "Rozvoz": "R-04 | 17.12.2026 - 18.12.2026 | Řidič: RUDA",
+    "Objednávka": "",
+    "Detail": "Auto naložené a vychstané opustilo sklad"
+  },
+  {
     "Čas": "18.12.2026 07:37:41",
     "Uživatel": "Ruda",
     "Akce": "Auto odjelo",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-005 ( SEVER ) | 10.10.2026 | Řidič: RUDAS",
     "Objednávka": "SLE-1026000755",
     "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "09.10.2026 12:39:11",
-    "Uživatel": "Velkej Luky",
-    "Akce": "Aktualizace",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
   }
 ]
