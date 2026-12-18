@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "18.12.2026 07:37:15",
+    "Uživatel": "Ruda",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "17.12.2026 18:54:59",
     "Uživatel": "Ruda",
     "Akce": "Přihlášení",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "R-005 ( SEVER ) | 10.10.2026 | Řidič: RUDAS",
     "Objednávka": "NAB-00078",
     "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "09.10.2026 11:47:00",
-    "Uživatel": "Malej Luky",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
   }
 ]
