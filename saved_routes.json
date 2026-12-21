@@ -6286,9 +6286,11 @@
       "SLE-1026001212": {
         "note": "",
         "addr": "Trnová 240 Trnová 33013",
-        "dispatch_status": "SMS",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "14:39",
+        "confirmed_window": "14:45 - 16:45"
       }
     },
     "itinerary_data": [
