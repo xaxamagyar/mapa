@@ -6279,9 +6279,11 @@
       "SLE-1026001223": {
         "note": "",
         "addr": "Dobrá Voda 3, Klatovy 33901",
-        "dispatch_status": "SMS",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "13:22",
+        "confirmed_window": "13:30 - 15:30"
       },
       "SLE-1026001212": {
         "note": "",
