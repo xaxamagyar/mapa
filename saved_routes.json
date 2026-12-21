@@ -6252,9 +6252,11 @@
       "SLE-1026001226": {
         "note": "",
         "addr": "Zakšínská 571/6 Praha 9 19000",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "10:20",
+        "confirmed_window": "10:30 - 12:30"
       },
       "SLE-1026001217": {
         "note": "",
