@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "21.12.2026 11:16:36",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "21.12.2026",
+    "Objednávka": "SLE-1026001226",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "21.12.2026 11:15:44",
     "Uživatel": "Anuš",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7986,14 +7994,6 @@
   {
     "Čas": "12.10.2026 07:29:50",
     "Uživatel": "Velkej Luky",
-    "Akce": "Přihlášení",
-    "Rozvoz": "",
-    "Objednávka": "",
-    "Detail": "Úspěšné přihlášení do dispečinku."
-  },
-  {
-    "Čas": "12.10.2026 06:26:21",
-    "Uživatel": "Malej Luky",
     "Akce": "Přihlášení",
     "Rozvoz": "",
     "Objednávka": "",
