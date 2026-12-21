@@ -6234,7 +6234,7 @@
         "confirmed_window": "08:00 - 10:00"
       },
       "SLE-1026001220": {
-        "note": "",
+        "note": "VOLAT 774 392 994",
         "addr": "Bělehradská, 2218 Kladno 27201",
         "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
@@ -6352,8 +6352,8 @@
         "PSČ": "27201",
         "Chyba": "",
         "Telefon": "+420774256434",
-        "Dobírka (Kč)": "9869",
-        "Poznámka": "",
+        "Dobírka (Kč)": "9869.0",
+        "Poznámka": "VOLAT 774 392 994",
         "lat": 50.13053,
         "lon": 14.12724,
         "E-shop": "Slevadoma.cz",
@@ -6531,7 +6531,7 @@
     ],
     "total_km": 508,
     "total_hours": "7h 31min",
-    "total_cod": 28489,
+    "total_cod": 28489.0,
     "kasac_value": 2000,
     "start_time_str": "07:00",
     "slow_mode": false,
