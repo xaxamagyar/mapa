@@ -6270,9 +6270,11 @@
       "SLE-1026001221": {
         "note": "",
         "addr": "Volduchy 90 Volduchy 338 22",
-        "dispatch_status": "",
+        "dispatch_status": "Potvrzeno",
         "pkg_count": 1,
-        "tt_price": 0.0
+        "tt_price": 0.0,
+        "confirmed_time": "12:14",
+        "confirmed_window": "12:15 - 14:15"
       },
       "SLE-1026001223": {
         "note": "",
