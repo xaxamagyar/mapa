@@ -6286,7 +6286,7 @@
       "SLE-1026001212": {
         "note": "",
         "addr": "Trnová 240 Trnová 33013",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       }
