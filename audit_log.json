@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "21.12.2026 11:44:07",
+    "Uživatel": "Anuš",
+    "Akce": "Stav: Potvrzení rozvozu",
+    "Rozvoz": "21.12.2026",
+    "Objednávka": "SLE-1026001223",
+    "Detail": "Zákazník může objednávku převzít"
+  },
+  {
     "Čas": "21.12.2026 11:43:41",
     "Uživatel": "Anuš",
     "Akce": "Stav: Potvrzení rozvozu",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-001 ( KIK ) | 13.10.2026 | Řidič: RUDAS",
     "Objednávka": "MAX-92602369",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "12.10.2026 07:34:28",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-001 ( KIK ) | 13.10.2026 | Řidič: RUDAS",
-    "Objednávka": "SLE-1026000890",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
