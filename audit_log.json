@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "21.12.2026 11:07:23",
+    "Uživatel": "Anuš",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "21.12.2026 08:09:42",
     "Uživatel": "Ruda",
     "Akce": "Přihlášení",
@@ -7990,13 +7998,5 @@
     "Rozvoz": "",
     "Objednávka": "",
     "Detail": "Vynucena blesková aktualizace dat ze Shoptetu."
-  },
-  {
-    "Čas": "11.10.2026 15:02:42",
-    "Uživatel": "Ruda",
-    "Akce": "Smazání",
-    "Rozvoz": "R-004 ( DVOUDENKA ) ZNOJMO | Neurčeno | Řidič: AAA",
-    "Objednávka": "",
-    "Detail": "Rozvoz přesunut do koše"
   }
 ]
