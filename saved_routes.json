@@ -6236,7 +6236,7 @@
         "note": "VOLAT 774 392 994",
         "addr": "Bělehradská, 2218 Kladno 27201",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001215": {
@@ -6264,7 +6264,7 @@
         "note": "",
         "addr": "K Jatkám 1261 Blatná 38801",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 2,
         "tt_price": 0.0,
         "confirmed_time": "12:26",
         "confirmed_window": "12:30 - 14:30"
@@ -6273,7 +6273,7 @@
         "note": "",
         "addr": "Dobrá Voda 3, Klatovy 33901",
         "dispatch_status": "Potvrzeno",
-        "pkg_count": 1,
+        "pkg_count": 3,
         "tt_price": 0.0
       },
       "SLE-1026001221": {
