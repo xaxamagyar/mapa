@@ -6263,7 +6263,7 @@
       "SLE-1026001231": {
         "note": "",
         "addr": "K Jatkám 1261 Blatná 38801",
-        "dispatch_status": "",
+        "dispatch_status": "SMS",
         "pkg_count": 1,
         "tt_price": 0.0
       },
