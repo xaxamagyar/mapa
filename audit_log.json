@@ -1,5 +1,13 @@
 [
   {
+    "Čas": "02.01.2027 01:20:51",
+    "Uživatel": "Host",
+    "Akce": "Přihlášení",
+    "Rozvoz": "",
+    "Objednávka": "",
+    "Detail": "Úspěšné přihlášení do dispečinku."
+  },
+  {
     "Čas": "02.01.2027 01:16:51",
     "Uživatel": "Velkej Luky",
     "Akce": "Přihlášení",
@@ -7989,14 +7997,6 @@
     "Akce": "Stav: Potvrzení rozvozu",
     "Rozvoz": "R-001 ( KIK ) | 13.10.2026 | Řidič: RUDAS",
     "Objednávka": "SLE-1026000898",
-    "Detail": "Zákazník může objednávku převzít"
-  },
-  {
-    "Čas": "12.10.2026 11:46:32",
-    "Uživatel": "Páťa",
-    "Akce": "Stav: Potvrzení rozvozu",
-    "Rozvoz": "R-001 ( KIK ) | 13.10.2026 | Řidič: RUDAS",
-    "Objednávka": "VOM-2026002241",
     "Detail": "Zákazník může objednávku převzít"
   }
 ]
