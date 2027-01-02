@@ -6985,7 +6985,9 @@
     },
     "total_tt_price": 0.0,
     "sleep_after_oid": null,
-    "day2_start_time_str": "08:00"
+    "day2_start_time_str": "08:00",
+    "locked_by": "Velkej Luky",
+    "locked_at": 1798852693.180894
   },
   {
     "id": "1798814701.884788",
